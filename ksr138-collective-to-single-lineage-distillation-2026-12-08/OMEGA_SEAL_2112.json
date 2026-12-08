@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "a0fc909cf38c46788d3cb9ade4274688",
+ "decision_id": "fd_cc3477499d124f70ae3f102f",
+ "seal_number": 2112,
+ "seal_label": "OMEGA-000002112",
+ "tenant": "cain42-publications",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr138-collective-to-single-lineage-distillation-2026-12-08/5b5ec732ef14f744ca1e984688e9b61a85e4e6fdf60dff2b85e8b660bf92e17c",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "7fa31ca4a8320c621357105bcee5356ffe80118e2c0cbb5705ae1471310579f9",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-08T16:32:37Z",
+ "expires_at": "2026-12-08T16:33:07Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "m0rWLfCQDrT6S3XqwCs6IdiSCK55ZaXG3+1rdMNrD78UBFR9Uw9sBT4K263CANJm0qAKBYD8ZpTOQ0lWxy9HAg=="
+}

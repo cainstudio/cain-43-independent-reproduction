@@ -1,0 +1,74 @@
+{
+  "schema": "cain43.preregistration.ksr138.v1",
+  "campaign_id": "KSR-138",
+  "title": "The Collective-to-Single-Lineage RSI Breakthrough: Autonomous Knowledge Distillation, G2 Failure Diagnosis & G0-G5 Recursive Evolution",
+  "frozen_at_utc": "2026-12-08T16:00:00Z",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "protected_evaluator": {
+    "path": "experiments/ksr136/protected_superorganism_eval.py",
+    "version": "2.0.0-frozen-ksr136",
+    "sha256": "ae3f45e0a1a84d0dcebf7ffce23499488257b6755844f32ff2d8e85bed96da3b",
+    "unchanged_verified_before_run": true
+  },
+  "fresh_seeds": {
+    "dev_seeds": [201, 202, 203, 204, 205, 206, 207, 208],
+    "held_out_seeds": [4001, 4002, 4003, 4004, 4005, 4006, 4007, 4008, 4009, 4010, 4011, 4012, 4013, 4014, 4015, 4016, 4017, 4018, 4019, 4020, 4021, 4022, 4023, 4024, 4025],
+    "independent_trajectories": 10,
+    "disjoint_from_ksr136_and_ksr137": true
+  },
+  "g2_failure_hypotheses_tested": [
+    "G2_H_A: Premature fixed screening cutoff (screen_limit=9) starves primary primitives in positions 10..15.",
+    "G2_H_B: Budget under-utilization (stopping with unused steps) leaves residual slots empty after meta-synthesis.",
+    "G2_H_C: Missing causal prior ordering wastes screening probes on low-value/redundant primitives.",
+    "G2_H_D: Lack of predecessor retention allows weak 2-op synthesis to replace stronger atomic sets.",
+    "G2_H_E: Negative-transfer contamination without incompatibility pruning."
+  ],
+  "comparative_arms_A_to_L": [
+    "A_frozen_G0_improver",
+    "B_ksr137_G3_predecessor",
+    "C_isolated_parent_lineages_best",
+    "D_four_lineage_collective",
+    "E_distilled_single_lineage_G5",
+    "F_distilled_no_inheritance",
+    "G_distilled_shuffled_corrupted",
+    "H_fixed_nonrecursive_improver",
+    "I_random_modification_baseline",
+    "J_human_designed_baseline",
+    "K_strongest_nonrecursive_equal_compute",
+    "L_strongest_nonrecursive_3x_compute"
+  ],
+  "primary_hypotheses": [
+    {
+      "id": "H1_distilled_beats_G0_and_ksr137_G3",
+      "claim": "Standalone Distilled Single-Lineage Improver (Arm E, 14 steps, ZERO parent consultation) beats frozen G0 (Arm A) by >= +0.20 AND beats KSR-137 G3 predecessor (Arm B) by >= +0.06 (Holm-adj p <= 0.05).",
+      "min_effect": 0.06
+    },
+    {
+      "id": "H2_distilled_beats_equal_and_3x_compute",
+      "claim": "Standalone Distilled Single-Lineage Improver (Arm E, 14 steps) beats BOTH strongest non-recursive equal-compute (Arm K, 14 steps) AND strongest non-recursive 3x compute (Arm L, 42 steps!) by >= +0.04 on fresh held-out seeds (Holm-adj p <= 0.05).",
+      "min_effect": 0.04
+    },
+    {
+      "id": "H3_distillation_causal_inheritance",
+      "claim": "Standalone Distilled Improver (Arm E) beats no-inheritance (Arm F) and shuffled/corrupted knowledge (Arm G) by >= +0.04 (Holm-adj p <= 0.05).",
+      "min_effect": 0.04
+    },
+    {
+      "id": "H4_G2_fix_and_recursive_improver_effect",
+      "claim": "Fixing G2's premature screening cutoff + dynamic budget reallocation produces statistically significant G2 > G1 AND significant second-order improver improvement (G5 vs G0 on fresh unseen target problems under matched 14-step budget).",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H5_unseen_domains_transfer_and_neg_transfer",
+      "claim": "Standalone Distilled Improver generalizes to completely unseen Domains 5 and 6 (never used during 4-lineage distillation!) by >= +0.10 over G0 while explicitly measuring and quarantining negative transfer.",
+      "min_effect": 0.10
+    }
+  ],
+  "statistical_protocol": {
+    "ci_method": "paired_bootstrap_95pct (B=1000)",
+    "p_value_method": "two_sided_paired_sign_flip_permutation",
+    "multiplicity_correction": "Holm-Bonferroni (alpha=0.05)",
+    "exclusion_rules": "Zero runs excluded; all failed, inconclusive, plateau, and negative-transfer observations preserved."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "cain43.evidence_manifest.v1",
+  "bundle": "ksr138-collective-to-single-lineage-distillation-2026-12-08",
+  "campaign": "KSR-138",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "source_commit": "cfc0082572f339f49bcdf00c97d759032896ad4e",
+  "merkle_root": "5b5ec732ef14f744ca1e984688e9b61a85e4e6fdf60dff2b85e8b660bf92e17c",
+  "verifier": "verify_ksr138_offline.py",
+  "files": [
+    {
+      "file": "CHECKPOINT.json",
+      "sha256": "7ef5a74ea249866f9f1aa7c7c82031a2fe6eec78ac00b0b554580371a151d83c",
+      "bytes": 172
+    },
+    {
+      "file": "PAPER_KSR138.md",
+      "sha256": "b4abdbba1740649b0804ac9c51da01f1bb64a2fd82730fbe1a708fcc9647fc55",
+      "bytes": 4699
+    },
+    {
+      "file": "PREREGISTRATION.json",
+      "sha256": "21b9153f1d5b95694397871ff5dc3a4d390998dda978ad23f9c2402b6d135b93",
+      "bytes": 3986
+    },
+    {
+      "file": "RESULTS.json",
+      "sha256": "a3d8ba72768c500b2d02e72e50b65cbfb95cc30d6a2eeaf3797d369383aae7ac",
+      "bytes": 41653
+    },
+    {
+      "file": "index.html",
+      "sha256": "16c9061bfa9c7b6dfc7c34e73131ab2e2bdbdc4271b7e996cb887a9c46ee1423",
+      "bytes": 1334
+    },
+    {
+      "file": "verify_ksr138_offline.py",
+      "sha256": "ff4131d5758c659cd53440228a11a6b67e00956d51b47b6f4f1f226eb968c436",
+      "bytes": 3850
+    }
+  ]
+}
