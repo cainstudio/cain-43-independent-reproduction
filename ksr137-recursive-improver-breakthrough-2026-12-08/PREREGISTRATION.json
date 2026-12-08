@@ -1,0 +1,53 @@
+{
+  "schema": "cain43.preregistration.ksr137.v1",
+  "campaign_id": "KSR-137",
+  "brief_addressed": "KSR-146 — Recursive Improver Breakthrough and Collective Meta-Synthesis",
+  "frozen_at_utc": "2026-12-08T15:34:00Z",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "protected_evaluator": {
+    "path": "experiments/ksr136/protected_superorganism_eval.py",
+    "version": "2.0.0-frozen-ksr136",
+    "sha256": "ae3f45e0a1a84d0dcebf7ffce23499488257b6755844f32ff2d8e85bed96da3b",
+    "unchanged_from_ksr136": true
+  },
+  "fresh_seeds": {
+    "dev_seeds": [101, 102, 103, 104, 105, 106, 107, 108],
+    "held_out_seeds": [3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009, 3010, 3011, 3012, 3013, 3014, 3015, 3016, 3017, 3018, 3019, 3020, 3021, 3022, 3023, 3024, 3025],
+    "independent_trajectories": 10,
+    "disjoint_from_ksr136": true
+  },
+  "primary_hypotheses": [
+    {
+      "id": "H1_G1_beats_G0",
+      "claim": "G1 (pair-aware residual diagnosis fixing D1xM1 early-stopping interference) beats frozen G0 editor under matched 14-step budget by >= +0.05 (Holm-adj p <= 0.05).",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H2_G2_beats_G1",
+      "claim": "G2 (diagnosis + immediate composite meta-synthesis) improves G1's improver under matched 14-step budget by >= +0.05 (Holm-adj p <= 0.05).",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H3_G3_beats_G2",
+      "claim": "G3 (4-lineage collective challenge + meta-synthesis) improves G2's improver under matched 14-step budget by >= +0.03 (Holm-adj p <= 0.05).",
+      "min_effect": 0.03
+    },
+    {
+      "id": "H4_G3_beats_nonrecursive_3x_compute",
+      "claim": "G3 (14 steps) beats the strongest non-recursive 3x compute control (42 steps!) on fresh held-out seeds across all 6 domains by >= +0.04 (Holm-adj p <= 0.05).",
+      "min_effect": 0.04
+    },
+    {
+      "id": "H5_collective_challenge_preserved",
+      "claim": "4-lineage verified collective challenge on unseen Domain 6 beats strongest isolated and equal-4x-compute single lineage with 0% poisoning FAR.",
+      "min_effect": 0.05
+    }
+  ],
+  "statistical_protocol": {
+    "ci_method": "paired_bootstrap_95pct (B=1000)",
+    "p_value_method": "two_sided_paired_sign_flip_permutation",
+    "multiplicity_correction": "Holm-Bonferroni (alpha=0.05)",
+    "exclusion_rules": "Zero runs excluded; all failures, nulls, and regressions preserved."
+  }
+}

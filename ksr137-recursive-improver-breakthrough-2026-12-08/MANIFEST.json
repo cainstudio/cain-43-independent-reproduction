@@ -1,0 +1,37 @@
+{
+  "schema": "cain43.evidence_manifest.v1",
+  "bundle": "ksr137-recursive-improver-breakthrough-2026-12-08",
+  "campaign": "KSR-137 (KSR-146 Brief)",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "source_commit": "6675a477659d2507a675cef3a016bfa2e1c30c36",
+  "merkle_root": "7eb791c4f7f557d08201cb0cdff3b690d86cd03529140ff8b8de3d1267adcf45",
+  "verifier": "verify_ksr137_offline.py",
+  "files": [
+    {
+      "file": "PAPER_KSR137.md",
+      "sha256": "add2be1dab17dcb4afed033badb120a7ace3c9429336b643cf3e6529490bf22a",
+      "bytes": 3722
+    },
+    {
+      "file": "PREREGISTRATION.json",
+      "sha256": "a46e77dbe35f7e5b8654eba653ad5acb7d39a54d84b631741b86a342f23f88dd",
+      "bytes": 2481
+    },
+    {
+      "file": "RESULTS.json",
+      "sha256": "de8e9b4e0ee4d4a9943394f614c9a1364e24227e184b1aa02fe673b0cb6adc0e",
+      "bytes": 16667
+    },
+    {
+      "file": "index.html",
+      "sha256": "adc3470eb30d460a6a3b1ba3f3b483ddc8748ab47712a42df1480c0e91bcf1c7",
+      "bytes": 1345
+    },
+    {
+      "file": "verify_ksr137_offline.py",
+      "sha256": "632138923be1091e4c9a7de6b3919d240936fa7ce3d30415ab7e04a4f694cc9f",
+      "bytes": 3397
+    }
+  ]
+}
