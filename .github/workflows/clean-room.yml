@@ -1,0 +1,31 @@
+name: clean-room-smoke
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Frozen artifact integrity
+        run: python evaluator/verify_frozen.py
+      - name: Evaluator adversarial suite
+        run: python evaluator/adversarial_tests.py
+      - name: Frozen engine smoke run (3 seeds)
+        run: python engine/run_frozen.py --quick --workers 2 --out results/smoke
+      - name: Partial evaluator (never REPRODUCED)
+        run: python evaluator/independent_evaluator.py --reproduction results/smoke --allow-partial --out results/SMOKE_EVALUATION.json
+      - name: Upload smoke artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-results
+          path: |
+            results/smoke
+            results/SMOKE_EVALUATION.json

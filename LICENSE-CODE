@@ -1,0 +1,61 @@
+CAIN-43 RESEARCH REPRODUCTION LICENSE v1.0
+Copyright (c) 2026 FIRME AI CORPORATION. All rights reserved.
+
+This license applies ONLY to the frozen engine snapshot under cain/ (the
+"Frozen Engine") in this repository. It is NOT an open-source license and it
+does not grant rights to the canonical CAIN engine or to any other CAIN code.
+
+1. PURPOSE
+   The Frozen Engine is released solely to allow a researcher to reproduce,
+   verify, audit or critique the published KSR-81R scientific result.
+
+2. GRANT
+   Subject to this license, you may:
+   (a) read, compile and execute the Frozen Engine locally;
+   (b) modify a private copy for the purpose of reproduction, audit, testing or
+       critique;
+   (c) publish your own raw results, logs, measurements, evaluation output and
+       conclusions;
+   (d) quote short excerpts of the Frozen Engine in a scientific publication,
+       review, or bug report for the purpose of explaining a reproducibility
+       finding.
+
+3. CONDITIONS
+   (a) You must preserve this license and all copyright notices in the Frozen
+       Engine and in any substantial portion you redistribute.
+   (b) You may not redistribute the Frozen Engine or a modified version of it as
+       a standalone package, library, product, benchmark suite, or training
+       corpus. Redistribution is permitted only as an unmodified part of a
+       verbatim copy of this reproduction repository.
+   (c) You may not use the Frozen Engine, or any derivative, for commercial
+       advantage, including paid services, proprietary products, model training
+       for commercial deployment, or resale.
+   (d) You may not remove or alter the status line, hash pins, provenance
+       notices, or the limitation that a hash/Merkle seal proves integrity and
+       not scientific truth.
+   (e) Any publication of results must identify the exact repository commit and
+       engine hashes used.
+
+4. NO PATENT OR TRADEMARK LICENSE
+   No patent license, trademark license, or rights to the CAIN name or marks are
+   granted.
+
+5. NO WARRANTY
+   THE FROZEN ENGINE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY ARISING FROM THE USE OF THE FROZEN ENGINE.
+
+7. TERMINATION
+   Rights terminate automatically if you breach this license. On termination you
+   must stop using and destroy copies of the Frozen Engine, while retaining the
+   right to keep and publish your own measured results.
+
+8. COMMERCIAL AND OTHER LICENSES
+   For commercial use, source access, or any use not granted here, contact
+   security@cainstudio.online.
+
+SPDX identifier: LicenseRef-CAIN-Research-Reproduction-1.0

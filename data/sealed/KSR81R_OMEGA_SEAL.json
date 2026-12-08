@@ -1,0 +1,13 @@
+{
+  "schema": "cain42.ksr81r.omega_seal_record.v1",
+  "seal_label": "OMEGA-000002034",
+  "verdict": "ALLOWED",
+  "bundle": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06",
+  "bundle_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+  "artifact_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+  "file_count": 66,
+  "verifier": "verify_ksr81r_offline.py (stdlib, zero CAIN imports): 13/13 PASS",
+  "tamper": "10/10 rejected (8 with manifest+Merkle re-hashed)",
+  "sealed_at_utc": "2026-12-06T12:21:52Z",
+  "means": "Re-verification of the record and exact statistical recomputation at sealing time. Cryptographic integrity != scientific truth. External novelty and reproduction remain PENDING."
+}

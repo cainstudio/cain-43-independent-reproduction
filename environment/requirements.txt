@@ -1,0 +1,5 @@
+# The experiment itself requires NO third-party packages.
+# Python 3.10+ standard library only.
+#
+# Optional, only for signing/verifying an attestation:
+# cryptography>=42

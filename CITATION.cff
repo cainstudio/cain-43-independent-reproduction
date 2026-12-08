@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, cite the package and the frozen experiment record."
+title: "CAIN-43 independent reproduction package: KSR-81R"
+abstract: >-
+  A standalone, hash-pinned reproduction kit for the KSR-81R confirmatory
+  experiment on autonomous micro-IR primitive invention and recursive
+  meta-improvement. Includes the frozen engine, sealed raw record, an independent
+  evaluator, an adversarial suite, and a signed-attestation format. AGI: not
+  established. RSI: experimental. Independent live engine reproductions: 0 at
+  publication.
+authors:
+  - name: "CAIN / FIRME AI Corporation"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "LicenseRef-CAIN-Research-Reproduction-1.0"
+repository-code: "https://github.com/cainstudio/cain-43-independent-reproduction"
+keywords:
+  - reproducibility
+  - recursive self-improvement
+  - program synthesis
+  - primitive invention
+  - independent evaluation

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+my-ed25519.pem
+results/reproduction/
+results/smoke/
+results/EVALUATION.json
+results/SMOKE_EVALUATION.json
+results/ATTESTATION.json
+results/*.log
+logs/
+results/.adversarial-*/

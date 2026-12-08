@@ -1,0 +1,9 @@
+{
+  "cain/__init__.py": "e625758dd0f52a00c986642ee25ca465ce598a57d625f72a7f3dce570b3bad82",
+  "cain/ksr81r/__init__.py": "d0ee5c4bcdcb3aea4166bb9ad51b6f70e45801e2e38ae35030a9c2820708c858",
+  "cain/ksr81r/diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+  "cain/ksr81r/domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35",
+  "cain/ksr81r/engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+  "cain/ksr81r/meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0"
+}

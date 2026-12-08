@@ -1,0 +1,57 @@
+{
+  "schema": "cain43.reproduction_attestation.v1",
+  "experiment_id": "KSR-81R",
+  "researcher": {
+    "name_or_pseudonym": "<your name or a stable pseudonym>",
+    "affiliation": "<optional>",
+    "contact": "<optional public contact>",
+    "public_key_ed25519_b64": "<base64 of your 32-byte Ed25519 public key>",
+    "independence_declaration": "I am not an employee, contractor, officer or agent of FIRME AI CORPORATION or CAIN, and I have no undisclosed conflict of interest. I executed the frozen engine myself in an environment I controlled."
+  },
+  "evidence": {
+    "repository_url": "https://github.com/cainstudio/cain-43-independent-reproduction",
+    "git_commit": "<git rev-parse HEAD>",
+    "engine_sha256": {
+      "cain/ksr81r/engine.py": "<sha256 from spec/ENGINE_SHA256.json>"
+    },
+    "sealed_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+    "environment": {
+      "os": "<uname -s -r>",
+      "arch": "<uname -m>",
+      "python": "<python3 --version>",
+      "cpu_count": 4,
+      "container_digest": null
+    },
+    "execution": {
+      "started_utc": "<from RUN_MANIFEST.json>",
+      "finished_utc": "<from RUN_MANIFEST.json>",
+      "command": "python3 engine/run_frozen.py --workers 4 --out results/reproduction",
+      "wall_s": null
+    },
+    "results": {
+      "reproduction_dir_sha256": "<sha256 of the canonical directory manifest you publish>",
+      "evaluation_json_sha256": "<sha256 of results/EVALUATION.json>",
+      "evaluation_verdict": "REPRODUCED",
+      "primary_claims_passed": 14,
+      "primary_claims_total": 14,
+      "structural_claims_passed": 2,
+      "determinism_mismatches": 0,
+      "disclosed_secondary_deviations": 0,
+      "secondary_control_within_tolerance": true
+    }
+  },
+  "deviations": [],
+  "conclusion": "REPRODUCED",
+  "limitations": [
+    "This attestation covers the frozen KSR-81R engine only.",
+    "It does not establish AGI, Level E, open-ended synthesis, or general recursive self-improvement.",
+    "A hash or seal proves integrity, not scientific truth."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "public_key_b64": "<same as researcher.public_key_ed25519_b64>",
+    "signature_b64": "<detached signature over the canonical JSON without the signature object>",
+    "signed_payload_sha256": "<sha256 of that canonical JSON>",
+    "signed_at_utc": "<ISO-8601 UTC>"
+  }
+}

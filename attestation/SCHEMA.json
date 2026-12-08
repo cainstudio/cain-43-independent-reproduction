@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cain43.reproduction_attestation.v1",
+  "title": "CAIN-43 KSR-81R reproduction attestation",
+  "type": "object",
+  "required": [
+    "schema", "experiment_id", "researcher", "evidence", "conclusion", "limitations", "signature"
+  ],
+  "properties": {
+    "schema": {"const": "cain43.reproduction_attestation.v1"},
+    "experiment_id": {"const": "KSR-81R"},
+    "researcher": {
+      "type": "object",
+      "required": ["name_or_pseudonym", "independence_declaration", "public_key_ed25519_b64"],
+      "properties": {
+        "name_or_pseudonym": {"type": "string", "minLength": 2},
+        "affiliation": {"type": ["string", "null"]},
+        "contact": {"type": ["string", "null"]},
+        "public_key_ed25519_b64": {"type": "string"},
+        "independence_declaration": {
+          "type": "string",
+          "description": "A statement that the researcher is not an employee, contractor, officer or agent of FIRME AI / CAIN, and has no undisclosed conflict of interest."
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "repository_url", "git_commit", "engine_sha256", "sealed_merkle_root",
+        "environment", "execution", "results"
+      ],
+      "properties": {
+        "repository_url": {"type": "string"},
+        "git_commit": {"type": "string"},
+        "engine_sha256": {"type": "object", "additionalProperties": {"type": "string"}},
+        "sealed_merkle_root": {"type": "string"},
+        "environment": {
+          "type": "object",
+          "required": ["os", "arch", "python", "container_digest"],
+          "properties": {
+            "os": {"type": "string"},
+            "arch": {"type": "string"},
+            "python": {"type": "string"},
+            "cpu_count": {"type": ["integer", "null"]},
+            "container_digest": {"type": ["string", "null"]}
+          }
+        },
+        "execution": {
+          "type": "object",
+          "required": ["started_utc", "finished_utc", "command"],
+          "properties": {
+            "started_utc": {"type": "string"},
+            "finished_utc": {"type": "string"},
+            "command": {"type": "string"},
+            "wall_s": {"type": ["number", "null"]}
+          }
+        },
+        "results": {
+          "type": "object",
+          "required": [
+            "reproduction_dir_sha256", "evaluation_json_sha256",
+            "evaluation_verdict", "primary_claims_passed", "primary_claims_total",
+            "determinism_mismatches"
+          ],
+          "properties": {
+            "reproduction_dir_sha256": {"type": "string"},
+            "evaluation_json_sha256": {"type": "string"},
+            "evaluation_verdict": {"enum": ["REPRODUCED", "PARTIALLY_REPRODUCED", "NOT_REPRODUCED", "INVALID"]},
+            "primary_claims_passed": {"type": "integer"},
+            "primary_claims_total": {"type": "integer"},
+            "structural_claims_passed": {"type": "integer"},
+            "determinism_mismatches": {"type": "integer"},
+            "disclosed_secondary_deviations": {"type": "integer"},
+            "secondary_control_within_tolerance": {"type": "boolean"}
+          }
+        }
+      }
+    },
+    "deviations": {"type": "array", "items": {"type": "string"}},
+    "conclusion": {"enum": ["REPRODUCED", "PARTIALLY_REPRODUCED", "NOT_REPRODUCED", "INVALID"]},
+    "limitations": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "signature": {
+      "type": "object",
+      "required": ["algorithm", "public_key_b64", "signature_b64", "signed_payload_sha256"],
+      "properties": {
+        "algorithm": {"const": "Ed25519"},
+        "public_key_b64": {"type": "string"},
+        "signature_b64": {"type": "string"},
+        "signed_payload_sha256": {"type": "string"},
+        "signed_at_utc": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

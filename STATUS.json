@@ -1,0 +1,53 @@
+{
+  "schema": "cain43.reproduction_status.v1",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "as_of_utc": "2026-12-08",
+  "experiment": {
+    "id": "KSR-81R",
+    "title": "Autonomous micro-IR primitive invention and recursive meta-improvement",
+    "frozen_engine_sha256_manifest": "spec/ENGINE_SHA256.json",
+    "sealed_record": "data/sealed/",
+    "sealed_record_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+    "sealed_omega_label": "OMEGA-000002034"
+  },
+  "classes_are_separate_and_never_merged": true,
+  "classifications": {
+    "A_external_review": {
+      "count": 1,
+      "scope": "Amanda (1amanda-ctrl), Ed25519 attestation, 2026-12-07T18:21:15Z. Reviewed the external-review ledger package and executed 47 deterministic offline checks on aarch64 Termux: 3/3 packaging/licence checks, 34/34 offline bundle verifiers, 10/12 active tamper rejection, and 10/10 KSR-84R seal/statistical checks over seeds 1000-1007. Does not include source-level live engine execution. No OMEGA seal implied."
+    },
+    "B_offline_artifact_verification": {
+      "count": 1,
+      "scope": "Same external attestation: SHA-256 manifests, Merkle roots, Ed25519 seals and published raw rows verified without rerunning the experiment."
+    },
+    "C_independent_statistical_reanalysis": {
+      "count": 1,
+      "scope": "Same external attestation: published contrasts recomputed from frozen raw rows. This is not a live execution."
+    },
+    "D_independent_live_engine_reproduction": {
+      "count": 0,
+      "scope": "None. No unaffiliated researcher has executed the frozen engine in an independently controlled environment and published a signed attestation with logs, raw output, evaluator output, deviations and conclusion."
+    },
+    "E_independent_scientific_replication": {
+      "count": 0,
+      "scope": "None. No independently implemented experiment has generated new evidence for the underlying hypothesis."
+    }
+  },
+  "internal_work_not_counted": {
+    "packaging_tests": "Documented in results/INTERNAL_CLEAN_ROOM_TEST.md",
+    "reason": "Performed by the CAIN operator on CAIN-controlled infrastructure. Internal execution is not independent."
+  },
+  "counter_rules": [
+    "An invitation is not a reproduction.",
+    "A downloaded repository is not a reproduction.",
+    "An offline verifier is not a live reproduction.",
+    "An internal CAIN execution is not independent.",
+    "A failed reproduction is published and never removed.",
+    "No counter is replaced by a projected or pending value."
+  ],
+  "open_reproduction_invitations": {
+    "status": "open",
+    "accepted_by_unaffiliated_researcher": false,
+    "document": "INVITATION.md"
+  }
+}

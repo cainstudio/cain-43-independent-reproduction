@@ -1,0 +1,35 @@
+{
+  "schema": "cain43.reproduction.environment_manifest.v1",
+  "experiment_id": "KSR-81R",
+  "runtime": {
+    "language": "Python",
+    "minimum_version": "3.10",
+    "tested_versions": ["3.10", "3.11", "3.12", "3.13", "3.14"],
+    "implementation": "CPython",
+    "third_party_packages": [],
+    "network_required": false,
+    "api_keys_required": false,
+    "model_weights_required": false,
+    "native_extensions": false
+  },
+  "container": {
+    "base_image": "python:3.12.7-slim-bookworm",
+    "base_image_digest": "record at build time with: docker image inspect --format '{{index .RepoDigests 0}}' python:3.12.7-slim-bookworm",
+    "notes": "Run with --network=none. Record the built image ID in your attestation."
+  },
+  "measured_reference_host": {
+    "os": "Linux",
+    "arch": "x86_64",
+    "python": "3.14",
+    "cpu_count": 8,
+    "serial_seconds_per_seed_all_16_arms": 33.6,
+    "estimated_40_seed_wall_time_4_workers": "6-12 minutes",
+    "estimated_40_seed_wall_time_1_worker": "22-30 minutes"
+  },
+  "determinism": {
+    "python_hash_seed": "0",
+    "forced_by_runner": true,
+    "disclosed_nondeterministic_arm": "SHUFFLED_FAILURE_MEMORY",
+    "reason": "CPython randomises string hashing per process; the arm's memory-key lookup uses hash()."
+  }
+}

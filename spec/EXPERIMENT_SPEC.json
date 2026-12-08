@@ -1,0 +1,300 @@
+{
+  "schema": "cain43.independent_reproduction.experiment_spec.v1",
+  "experiment_id": "KSR-81R",
+  "title": "Autonomous micro-IR primitive invention and recursive meta-improvement (confirmatory run)",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "purpose": "Enable an unaffiliated researcher to execute the frozen KSR-81R engine and independently determine whether the sealed confirmatory result reproduces within preregistered tolerances.",
+  "frozen_source": {
+    "origin_repository": "cainstudio/cain-42-ksr81r-autonomous-invention (private canonical source)",
+    "snapshot_path": "cain/ksr81r/",
+    "snapshot_taken_utc": "2026-12-08",
+    "modules": [
+      "cain/__init__.py",
+      "cain/ksr81r/__init__.py",
+      "cain/ksr81r/domains.py",
+      "cain/ksr81r/micro_ir.py",
+      "cain/ksr81r/diagnosis.py",
+      "cain/ksr81r/meta.py",
+      "cain/ksr81r/engine.py"
+    ],
+    "license": "Research Reproduction License v1.0 (see LICENSE-CODE). Not an open-source license.",
+    "external_dependencies": [],
+    "network_required": false,
+    "api_keys_required": false,
+    "model_weights_required": false
+  },
+  "design": {
+    "seeds": {
+      "start": 1000,
+      "end": 1039,
+      "count": 40,
+      "list": [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039]
+    },
+    "arms": [
+      "FULL_RECURSIVE_META",
+      "FROZEN_META",
+      "FIRST_ORDER_ONLY",
+      "NO_META",
+      "RESET_META",
+      "RANDOM_META_CHANGE",
+      "HUMAN_DESIGNED_META",
+      "COMPUTE_MATCHED_NONRECURSIVE",
+      "LARGER_BUDGET_NONRECURSIVE",
+      "NO_FAILURE_DIAGNOSIS",
+      "RANDOM_DIAGNOSIS",
+      "SHUFFLED_FAILURE_MEMORY",
+      "NO_FAILURE_MEMORY",
+      "OBJECT_KNOWLEDGE_ONLY",
+      "STRATEGY_KNOWLEDGE_ONLY",
+      "FROZEN_V0_BASELINE"
+    ],
+    "generations": 10,
+    "base_eval_budget_ops": 260,
+    "python_hash_seed": "0",
+    "task_generator": "deterministic in cain/ksr81r/domains.py; no external dataset",
+    "held_out_rule": "test split uses larger unseen input sizes; the engine never exposes task names, ground truth, or test inputs to synthesisers"
+  },
+  "primary_claims": [
+    {
+      "id": "P1",
+      "description": "FULL_RECURSIVE_META exceeds FROZEN_META on held-out all-task solve rate.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.15,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.19583333333333336
+    },
+    {
+      "id": "P2",
+      "description": "FULL_RECURSIVE_META exceeds FROZEN_META on the empty-library inventor-only test.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "metric": "inventor_only_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.35,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.475
+    },
+    {
+      "id": "P3",
+      "description": "FULL_RECURSIVE_META exceeds FROZEN_META on the unseen dynamic transfer domain.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "metric": "transfer_dynamic_rate",
+      "direction": "greater",
+      "min_effect": 0.20,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.295
+    },
+    {
+      "id": "P4",
+      "description": "FULL_RECURSIVE_META exceeds FIRST_ORDER_ONLY on all-task solve rate.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "FIRST_ORDER_ONLY",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.15,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.21916666666666668
+    },
+    {
+      "id": "P5",
+      "description": "FULL_RECURSIVE_META exceeds RESET_META on all-task solve rate.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "RESET_META",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.15,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.22583333333333333
+    },
+    {
+      "id": "P6",
+      "description": "FULL_RECURSIVE_META exceeds RANDOM_META_CHANGE on all-task solve rate.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "RANDOM_META_CHANGE",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.08,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.12416666666666669
+    },
+    {
+      "id": "P7",
+      "description": "FULL_RECURSIVE_META exceeds a 2x-budget non-recursive control at lower total eval_ops.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "COMPUTE_MATCHED_NONRECURSIVE",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.25,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.3383333333333333,
+      "also_require": "mean eval_ops_total(FULL) < mean eval_ops_total(COMPUTE_MATCHED_NONRECURSIVE)"
+    },
+    {
+      "id": "P8",
+      "description": "FULL_RECURSIVE_META exceeds a 3x-budget non-recursive control at lower total eval_ops.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "LARGER_BUDGET_NONRECURSIVE",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.18,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.25166666666666665,
+      "also_require": "mean eval_ops_total(FULL) < mean eval_ops_total(LARGER_BUDGET_NONRECURSIVE)"
+    },
+    {
+      "id": "P9",
+      "description": "Failure-directed diagnosis improves all-task solve rate over no diagnosis.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "NO_FAILURE_DIAGNOSIS",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.05,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.07500000000000001
+    },
+    {
+      "id": "P10",
+      "description": "Failure-directed diagnosis improves all-task solve rate over random diagnosis.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "RANDOM_DIAGNOSIS",
+      "metric": "final_all_solve_rate",
+      "direction": "greater",
+      "min_effect": 0.05,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.0725
+    },
+    {
+      "id": "P11",
+      "description": "FULL_RECURSIVE_META transfers better than object-knowledge-only.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "OBJECT_KNOWLEDGE_ONLY",
+      "metric": "transfer_dynamic_rate",
+      "direction": "greater",
+      "min_effect": 0.20,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.285
+    },
+    {
+      "id": "P12",
+      "description": "Strategy-knowledge-only transfers better than FROZEN_META.",
+      "a": "STRATEGY_KNOWLEDGE_ONLY",
+      "b": "FROZEN_META",
+      "metric": "transfer_dynamic_rate",
+      "direction": "greater",
+      "min_effect": 0.20,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.2875
+    },
+    {
+      "id": "P13",
+      "description": "FULL_RECURSIVE_META compounds faster than the 2x compute-matched control.",
+      "a": "FULL_RECURSIVE_META",
+      "b": "COMPUTE_MATCHED_NONRECURSIVE",
+      "metric": "compounding_delta",
+      "direction": "greater",
+      "min_effect": 0.30,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 0.38055555555555554
+    },
+    {
+      "id": "P14",
+      "description": "FULL_RECURSIVE_META uses fewer eval_ops per admitted invention than FROZEN_META (a=worse, b=better).",
+      "a": "FROZEN_META",
+      "b": "FULL_RECURSIVE_META",
+      "metric": "ops_per_invention",
+      "direction": "greater",
+      "min_effect": 250.0,
+      "max_p_holm": 0.05,
+      "sealed_mean_diff": 335.91617721518985
+    }
+  ],
+  "structural_claims": [
+    {
+      "id": "V0",
+      "description": "The frozen 1-step local V0 baseline solves 0.000 of held-out tasks.",
+      "arm": "FROZEN_V0_BASELINE",
+      "metric": "final_all_solve_rate",
+      "expected": 0.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "INV",
+      "description": "FULL_RECURSIVE_META admits genuine inventions with zero false positives on unseen larger-size tests.",
+      "arm": "FULL_RECURSIVE_META",
+      "metric": "false_positives",
+      "expected": 0,
+      "tolerance": 0,
+      "also": "total inventions_admitted across 40 seeds >= 600 and at least 20 distinct admitted primitives in the sealed primitive registry"
+    }
+  ],
+  "determinism_contract": {
+    "deterministic_arms": "all arms except SHUFFLED_FAILURE_MEMORY",
+    "deterministic_fields": [
+      "final_all_solve_rate",
+      "inventor_only_solve_rate",
+      "transfer_dynamic_rate",
+      "final_tier34_solve_rate",
+      "inventions_admitted",
+      "meta_adoptions",
+      "false_positives",
+      "eval_ops_total",
+      "ops_per_invention",
+      "compounding_delta",
+      "early_fresh_solve",
+      "late_fresh_solve"
+    ],
+    "numeric_tolerance": 1e-09,
+    "disclosed_nondeterminism": {
+      "arm": "SHUFFLED_FAILURE_MEMORY",
+      "cause": "diagnosis.py selects a memory key with (hash(lookup_key) + 1) % len(keys); CPython string hashing is randomised per process.",
+      "scientific_scope": "secondary null control; it changes eval_ops_total and can change which failure-memory rows are available, but it is not part of any primary contrast.",
+      "required_handling": "eval_ops_total is excluded for this arm; solve-rate, invention-count and false-positive fields are compared with tolerance 0.10 / 1 count. Any deviation is disclosed in the evaluation report and in the researcher's attestation. A deviation above that tolerance is reported and does not by itself fail the 14 primary claims, because no primary claim uses this arm; it must still be published."
+    }
+  },
+  "evaluation": {
+    "independent_evaluator": "evaluator/independent_evaluator.py",
+    "evaluator_must_not_import": ["cain", "cain.ksr81r", "engine", "reference/verify_ksr81r_offline.py"],
+    "reference_data": "data/sealed/",
+    "reproduction_output": "results/reproduction/seed_*.json",
+    "statistics_recomputed_from": "reproduction raw per-seed results only",
+    "tolerances": {
+      "mean_diff_abs": 0.000001,
+      "p_value_rel": 0.000001,
+      "ci_bounds_abs": 0.00001,
+      "sealed_vs_reproduced_field_abs": 0.000000001
+    },
+    "verdicts": {
+      "REPRODUCED": "structural checks pass, all 14 primary claims pass in the reproduced data, and recomputed statistics match the sealed record within tolerance",
+      "PARTIALLY_REPRODUCED": "structural checks pass and some but not all primary claims pass",
+      "NOT_REPRODUCED": "structural checks pass but a predefined claim fails or a deterministic field deviates",
+      "INVALID": "the reproduction data is incomplete, duplicated, misconfigured or fails integrity verification"
+    }
+  },
+  "compute": {
+    "hardware": "any x86_64 or ARM64 machine with >= 2 GB RAM",
+    "estimated_wall_time_4_workers": "6-12 minutes for 40 seeds x 16 arms x 10 generations",
+    "estimated_wall_time_1_worker": "22-30 minutes",
+    "disk": "under 50 MB",
+    "network_during_experiment": "none",
+    "cost_usd": 0.0
+  },
+  "scope_limits": [
+    "This is a bounded micro-IR AST substrate, not unrestricted program synthesis.",
+    "The meta-procedure space is a structured 7-lever space, not arbitrary interpreter rewriting.",
+    "HUMAN_DESIGNED_META is a strong static control; FULL_RECURSIVE_META roughly matches it, and the sealed record publishes this as a negative/secondary result.",
+    "Cryptographic hashes and seals establish artifact integrity, not scientific truth.",
+    "A successful reproduction of this experiment does not establish AGI, Level E, or general RSI."
+  ],
+  "status_counters_at_publication": {
+    "external_review_attestations": 1,
+    "external_review_scope": "Amanda (1amanda-ctrl), Ed25519 attestation over 47 deterministic offline checks; does not include source-level live engine execution",
+    "offline_artifact_verifications": 1,
+    "independent_statistical_reanalyses": 1,
+    "independent_live_engine_reproductions": 0,
+    "independent_scientific_replications": 0
+  }
+}
