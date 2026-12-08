@@ -1,0 +1,52 @@
+{
+  "schema": "cain43.evidence_manifest.v1",
+  "bundle": "ksr118-135-rsi-institution-2026-12-08",
+  "campaigns": "KSR-118..KSR-135 (executing KSR-116..KSR-138 briefs)",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "source_commit": "f26bb0f5c7be9ac509d5a00bc5cff1d6b2a7703d",
+  "merkle_root": "78e9edbc9a134244e70ae63a0c5af4a06a694b2ad8ddfa66653bd99e809191da",
+  "verifier": "verify_ksr118_135_offline.py",
+  "files": [
+    {
+      "file": "LIVE_OBSERVATORY_SNAPSHOT.json",
+      "sha256": "259be8e5854c88727d8519dcd87b933a0ae3e3c44ef9475260266f780ec35053",
+      "bytes": 4645
+    },
+    {
+      "file": "LIVE_ORGANISM_LEDGER.jsonl",
+      "sha256": "76cf5a0baa9e3206f5ee5b4009d6beb405e1cdc83d3cbfa2650504ce1e05ddfd",
+      "bytes": 2429
+    },
+    {
+      "file": "PAPER_KSR118_135.md",
+      "sha256": "b55b92816a1226f89621bc200cb7069c9cbffa4c152a74bd3962f02e2ecec442",
+      "bytes": 4070
+    },
+    {
+      "file": "PREREGISTRATION.json",
+      "sha256": "a83e0a6ac9a4e8a471727d366d0f1821fbf3c356cdc64c0e98126b9b56b2ab7a",
+      "bytes": 5845
+    },
+    {
+      "file": "REPLICATION_REGISTRY.json",
+      "sha256": "36e851b9421b62fbfe1f6ce195383ee428c1cfdea989eee0e2d5c6262745167f",
+      "bytes": 7923
+    },
+    {
+      "file": "RESULTS.json",
+      "sha256": "db11f219fe9157f44d20ef1ac907b256d3df9009915e0732d005585e967cdc2c",
+      "bytes": 44275
+    },
+    {
+      "file": "index.html",
+      "sha256": "c19eea60147bc92aa3eaf710ce0a598cea24ee92f87df303b5b9cc763736fe7c",
+      "bytes": 1963
+    },
+    {
+      "file": "verify_ksr118_135_offline.py",
+      "sha256": "903db1ee40ad6a562b785bf256574bf9e61508089dd467325080336ca387cdec",
+      "bytes": 5956
+    }
+  ]
+}

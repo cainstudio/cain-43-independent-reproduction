@@ -1,0 +1,97 @@
+{
+  "schema": "cain43.preregistration.v1",
+  "frozen_at_utc": "2026-12-08T13:58:00Z",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "protected_evaluator": {
+    "path": "experiments/ksr_protected_eval/evaluator.py",
+    "version": "1.0.0-frozen",
+    "sha256": "8ec48a9be25ba99ddc4d7862d4ce29a32f80157554b73b35c05c5cca21dd54c0",
+    "non_interference_checks_passed": "8/8"
+  },
+  "campaign_id_allocation": {
+    "note": "KSR-113..115 are occupied by session cain-studio-platform-15; KSR-116 and reserved KSR-117 are occupied by a concurrent Claude Code session (experiments/ksr116/CLAIMED.md). To preserve historical integrity without collision, this unified suite occupies KSR-118 through KSR-133.",
+    "mapping": {
+      "KSR-118": "Autonomous Discovery & Cumulative Knowledge Evolution (KSR-116 brief)",
+      "KSR-119": "Continuous Live Production RSI Organism — 30-Minute Cycle (KSR-117 brief)",
+      "KSR-120": "Autonomous Strategic RSI — Multi-Engine Coordination & Planning (KSR-118 brief)",
+      "KSR-121": "Autonomous Open-World Discovery & Mechanism Invention (KSR-119 brief)",
+      "KSR-122": "The Recursive Intelligence Proof Engine — Improvement of the Improver (KSR-120 brief)",
+      "KSR-123": "The Autonomous RSI Research Institution — Paired Editor-Target & Registry (KSR-121 brief)",
+      "KSR-124": "The Federated RSI Intelligence Network — Multi-Lineage & Immune System (KSR-122 brief)",
+      "KSR-125": "The Independent Scientific Replication Network — Registry & Clean-Room (KSR-123 brief)",
+      "KSR-126": "The Open-World Scientific Generalization Engine — Zero-Shot & Adaptive Transfer (KSR-124 brief)",
+      "KSR-127": "Full-Stack Recursive Self-Improvement Evolution — 10-Track Stack (KSR-125 brief)",
+      "KSR-128": "Autonomous Architecture-Level RSI Engine — Co-Evolution & Designer Evolution (KSR-126 brief)",
+      "KSR-129": "The Recursive Scientific Intelligence Engine — Causal/Uncertainty/Method (KSR-127 brief)",
+      "KSR-130": "Recursive Knowledge Correction Engine — Contradiction & Retraction G0-G5 (KSR-128 brief)",
+      "KSR-131": "Autonomous Mechanism Invention — Novelty & Transfer Proof (KSR-129 brief)",
+      "KSR-132": "Autonomous Research Strategy Engine — EIG Planning & Dead-End Detection (KSR-130 brief)",
+      "KSR-133": "Collective Discovery Intelligence — Specialized Multi-Engine Advantage (KSR-131 brief)"
+    }
+  },
+  "seeds": {
+    "dev_seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "held_out_seeds": [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020],
+    "independent_trajectories": 8
+  },
+  "primary_hypotheses": [
+    {
+      "id": "H1_autonomous_discovery",
+      "campaign": "KSR-118 / KSR-121 / KSR-131",
+      "claim": "Autonomous discovery + mechanism invention outperforms frozen baseline, random search, and equal-compute non-recursive control on held-out tasks by >= +0.08.",
+      "null": "Delta <= 0 or indistinguishable from equal-compute non-recursive search (Holm-Bonferroni adj p > 0.05).",
+      "min_effect": 0.08
+    },
+    {
+      "id": "H2_paired_editor_improver",
+      "campaign": "KSR-122 / KSR-123 / KSR-127",
+      "claim": "Evolved Editor (G3-G5) outperforms frozen G0 Editor on identical frozen targets under matched compute by >= +0.05 (Editor Effect).",
+      "null": "Evolved editor advantage <= 0 or does not survive Holm-Bonferroni alpha=0.05.",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H3_cross_domain_transfer",
+      "campaign": "KSR-126",
+      "claim": "Validated discoveries from Domains 1-4 improve held-out unfamiliar Domain 5 (code_repair_routing) in zero-shot and adaptive transfer by >= +0.05 over no-inheritance control.",
+      "null": "Transfer delta <= 0 or negative transfer dominates.",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H4_federated_collective",
+      "campaign": "KSR-124 / KSR-133",
+      "claim": "Verified federated exchange across 4 independent lineages outperforms strongest isolated lineage and equal-total-compute pooled control by >= +0.03 while keeping poisoning FAR <= 0.10.",
+      "null": "Federation advantage <= 0 or FAR > 0.10.",
+      "min_effect": 0.03
+    },
+    {
+      "id": "H5_strategic_planning_deadend",
+      "campaign": "KSR-120 / KSR-132",
+      "claim": "Adaptive EIG strategic planner with dead-end detection achieves higher verified progress per compute unit than fixed and random schedules.",
+      "null": "Strategic efficiency <= fixed/random schedule.",
+      "min_effect": 0.05
+    },
+    {
+      "id": "H6_architecture_designer_evo",
+      "campaign": "KSR-128",
+      "claim": "Evolved architecture designer produces superior successor architectures on fresh design tasks compared to frozen G0 designer by >= +0.04 without uncontrolled complexity bloat.",
+      "null": "Designer advantage <= 0 or complexity-adjusted score regresses.",
+      "min_effect": 0.04
+    },
+    {
+      "id": "H7_recursive_knowledge_correction",
+      "campaign": "KSR-129 / KSR-130",
+      "claim": "Contradiction-driven knowledge correction improves multi-generation accuracy over uncorrected inheritance by >= +0.06 with net positive corrections (true corrections > false corrections).",
+      "null": "Correction delta <= 0 or false corrections >= true corrections.",
+      "min_effect": 0.06
+    }
+  ],
+  "statistical_protocol": {
+    "ci_method": "paired_bootstrap_95pct",
+    "bootstrap_resamples": 1000,
+    "p_value_method": "two_sided_paired_sign_flip_permutation",
+    "multiplicity_correction": "Holm-Bonferroni",
+    "alpha": 0.05,
+    "exclusion_rules": "Zero runs excluded; all failed, inconclusive, plateau, and regressed runs preserved in raw records."
+  }
+}
