@@ -83,8 +83,9 @@ pretend it happened.
 
 ## Contact
 
-Open an issue or discussion at
-`https://github.com/cainstudio/cain-43-independent-reproduction`.
+Open an issue or join the discussion at
+`https://github.com/cainstudio/cain-43-independent-reproduction/issues/1` and
+`https://github.com/cainstudio/cain-43-independent-reproduction/discussions/2`.
 Security or licensing: `security@cainstudio.online`.
 
 **Status of this invitation:** open. No unaffiliated researcher has accepted at the

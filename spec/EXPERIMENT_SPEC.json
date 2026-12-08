@@ -2,7 +2,7 @@
   "schema": "cain43.independent_reproduction.experiment_spec.v1",
   "experiment_id": "KSR-81R",
   "title": "Autonomous micro-IR primitive invention and recursive meta-improvement (confirmatory run)",
-  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
   "purpose": "Enable an unaffiliated researcher to execute the frozen KSR-81R engine and independently determine whether the sealed confirmatory result reproduces within preregistered tolerances.",
   "frozen_source": {
     "origin_repository": "cainstudio/cain-42-ksr81r-autonomous-invention (private canonical source)",
@@ -28,7 +28,48 @@
       "start": 1000,
       "end": 1039,
       "count": 40,
-      "list": [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039]
+      "list": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039
+      ]
     },
     "arms": [
       "FULL_RECURSIVE_META",
@@ -84,7 +125,7 @@
       "b": "FROZEN_META",
       "metric": "transfer_dynamic_rate",
       "direction": "greater",
-      "min_effect": 0.20,
+      "min_effect": 0.2,
       "max_p_holm": 0.05,
       "sealed_mean_diff": 0.295
     },
@@ -174,7 +215,7 @@
       "b": "OBJECT_KNOWLEDGE_ONLY",
       "metric": "transfer_dynamic_rate",
       "direction": "greater",
-      "min_effect": 0.20,
+      "min_effect": 0.2,
       "max_p_holm": 0.05,
       "sealed_mean_diff": 0.285
     },
@@ -185,7 +226,7 @@
       "b": "FROZEN_META",
       "metric": "transfer_dynamic_rate",
       "direction": "greater",
-      "min_effect": 0.20,
+      "min_effect": 0.2,
       "max_p_holm": 0.05,
       "sealed_mean_diff": 0.2875
     },
@@ -196,7 +237,7 @@
       "b": "COMPUTE_MATCHED_NONRECURSIVE",
       "metric": "compounding_delta",
       "direction": "greater",
-      "min_effect": 0.30,
+      "min_effect": 0.3,
       "max_p_holm": 0.05,
       "sealed_mean_diff": 0.38055555555555554
     },
@@ -209,7 +250,7 @@
       "direction": "greater",
       "min_effect": 250.0,
       "max_p_holm": 0.05,
-      "sealed_mean_diff": 335.91617721518985
+      "sealed_mean_diff": 335.91617721518986
     }
   ],
   "structural_claims": [
@@ -257,15 +298,20 @@
   },
   "evaluation": {
     "independent_evaluator": "evaluator/independent_evaluator.py",
-    "evaluator_must_not_import": ["cain", "cain.ksr81r", "engine", "reference/verify_ksr81r_offline.py"],
+    "evaluator_must_not_import": [
+      "cain",
+      "cain.ksr81r",
+      "engine",
+      "reference/verify_ksr81r_offline.py"
+    ],
     "reference_data": "data/sealed/",
     "reproduction_output": "results/reproduction/seed_*.json",
     "statistics_recomputed_from": "reproduction raw per-seed results only",
     "tolerances": {
-      "mean_diff_abs": 0.000001,
-      "p_value_rel": 0.000001,
-      "ci_bounds_abs": 0.00001,
-      "sealed_vs_reproduced_field_abs": 0.000000001
+      "mean_diff_abs": 1e-06,
+      "p_value_rel": 1e-06,
+      "ci_bounds_abs": 1e-05,
+      "sealed_vs_reproduced_field_abs": 1e-09
     },
     "verdicts": {
       "REPRODUCED": "structural checks pass, all 14 primary claims pass in the reproduced data, and recomputed statistics match the sealed record within tolerance",
@@ -292,9 +338,12 @@
   "status_counters_at_publication": {
     "external_review_attestations": 1,
     "external_review_scope": "Amanda (1amanda-ctrl), Ed25519 attestation over 47 deterministic offline checks; does not include source-level live engine execution",
-    "offline_artifact_verifications": 1,
-    "independent_statistical_reanalyses": 1,
     "independent_live_engine_reproductions": 0,
-    "independent_scientific_replications": 0
+    "independent_scientific_replications": 0,
+    "external_review_independence_verified": false,
+    "offline_artifact_verifications_signer_reported_scoped": 1,
+    "verified_independent_offline_artifact_verifications": 0,
+    "statistical_reanalyses_signer_reported_scoped": 1,
+    "verified_independent_statistical_reanalyses": 0
   }
 }

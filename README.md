@@ -8,9 +8,9 @@ independently, whether the sealed result survives. The counters below are litera
 
 | Evidence class | Count | Scope |
 |---|---:|---|
-| External reviewer attestations | **1** | Amanda (`1amanda-ctrl`), Ed25519, 47 deterministic offline checks (3 packaging + 34 bundle + 10 KSR-84R replay), 2026-12-07. Does **not** include source-level live engine execution. |
-| Offline artifact verifications | **1** | Same attestation: SHA-256 manifests, Merkle roots, Ed25519 seals, published raw rows. |
-| Independent statistical reanalyses | **1** | Same attestation: recomputation of published contrasts from frozen raw data. |
+| External reviewer attestations | **1** | Amanda (`1amanda-ctrl`), Ed25519, 47 deterministic offline checks (3 packaging + 34 bundle + 10 KSR-84R replay), 2026-12-07. **Independence unverified** by the ledger's own assessment. Does **not** include source-level live engine execution. |
+| Offline artifact verifications | **1 signer-reported** | Same attestation: SHA-256 manifests, Merkle roots, Ed25519 seals, published raw rows. **0 verified independent.** |
+| Statistical reanalyses reported in a scoped attestation | **1 signer-reported** | Same attestation: recomputation of published contrasts from frozen raw data. **0 verified independent.** |
 | **Independent live engine reproductions** | **0** | No unaffiliated researcher has executed the frozen engine in an independently controlled environment and published a signed attestation. |
 | **Independent scientific replications** | **0** | No unaffiliated researcher has independently implemented the experiment and generated new evidence for the hypothesis. |
 
@@ -69,7 +69,9 @@ Expected evaluator verdict on a correct run: `REPRODUCED`, with
 `14/14` primary claims and `2/2` structural claims.
 
 If your run differs, that is the most important result in this repository. Publish it.
-See [`docs/EXTERNAL_SUBMISSION.md`](docs/EXTERNAL_SUBMISSION.md).
+See [`docs/EXTERNAL_SUBMISSION.md`](docs/EXTERNAL_SUBMISSION.md). The public
+invitation is [issue #1](https://github.com/cainstudio/cain-43-independent-reproduction/issues/1)
+and [discussion #2](https://github.com/cainstudio/cain-43-independent-reproduction/discussions/2).
 
 ### Smoke test (3 seeds, ~2 min)
 

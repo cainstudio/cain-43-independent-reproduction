@@ -4,9 +4,9 @@
 
 | Class | Who does it | What it proves | Current count |
 |---|---|---|---|
-| **A. External review** | A qualified reviewer inspects specified artifacts and publishes a scoped attestation. | That the named artifacts were inspected and the scoped checks were run. | **1** (Amanda, scoped) |
-| **B. Offline artifact verification** | An independent verifier validates published records without rerunning the experiment. | Record integrity and recomputability, not live execution. | **1** (same attestation) |
-| **C. Independent statistical reanalysis** | An independent evaluator recalculates published results from frozen raw data. | That the published statistics follow from the published rows. | **1** (same attestation) |
+| **A. External review** | A qualified reviewer inspects specified artifacts and publishes a scoped attestation. | That the named artifacts were inspected and the scoped checks were run. | **1** (Amanda; scoped; independence unverified) |
+| **B. Offline artifact verification** | An independent verifier validates published records without rerunning the experiment. | Record integrity and recomputability, not live execution. | **1 signer-reported** (0 verified independent) |
+| **C. Independent statistical reanalysis** | An independent evaluator recalculates published results from frozen raw data. | That the published statistics follow from the published rows. | **1 signer-reported** (0 verified independent) |
 | **D. Independent live engine reproduction** | An unaffiliated researcher executes the actual frozen engine in an independently controlled environment. | That the engine, on another machine, regenerates the result. | **0** |
 | **E. Independent scientific replication** | An unaffiliated researcher independently implements or reimplements the experiment and evaluates the hypothesis with new evidence. | That the scientific claim survives a genuinely new experiment. | **0** |
 
