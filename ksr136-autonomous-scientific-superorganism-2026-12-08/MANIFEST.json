@@ -1,0 +1,42 @@
+{
+  "schema": "cain43.evidence_manifest.v1",
+  "bundle": "ksr136-autonomous-scientific-superorganism-2026-12-08",
+  "campaign": "KSR-136 (KSR-142 & KSR-143)",
+  "legal_entity": "FIRME AI CORPORATION",
+  "scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "source_commit": "1e4bd2a90d79d420be358c394a2019316819bdd3",
+  "merkle_root": "d321a20632f9491f3d74b06258832cb72194d09dee387d1be8c0ba11cfe34d1a",
+  "verifier": "verify_ksr136_offline.py",
+  "files": [
+    {
+      "file": "CHECKPOINT.json",
+      "sha256": "8f84a5394e1bad33db9e2c90dc55785c41839d3dc58a38b9f9dde2b62850fd03",
+      "bytes": 286
+    },
+    {
+      "file": "PAPER_KSR136.md",
+      "sha256": "94844a367af83f237c4fffdda17e4f7369a0a43f96398f186269cb282e20b12d",
+      "bytes": 3855
+    },
+    {
+      "file": "PREREGISTRATION.json",
+      "sha256": "b6242aa85c4023bafd15804629862bba6fdc0b4641c27277bc712e4047b745db",
+      "bytes": 2695
+    },
+    {
+      "file": "RESULTS.json",
+      "sha256": "155545a08056d60716276fff2abb8838c48903ce558cce3d87cbd3e90e73e43b",
+      "bytes": 19230
+    },
+    {
+      "file": "index.html",
+      "sha256": "9d2f00f7cde339d65dd50e075f26ad4cfafa7020d9b592faa6f7b4bd519275ee",
+      "bytes": 1406
+    },
+    {
+      "file": "verify_ksr136_offline.py",
+      "sha256": "6618c319971ae4a6ae31988ef776b6c994eb879fa84ebd963db8aa70f1e60f40",
+      "bytes": 3382
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "campaign_id": "KSR-136",
+  "checkpoint_utc": "2026-12-08T14:50:01Z",
+  "completed_generations": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "resumable": true,
+  "results_sha256": "2485c2c25061c8f2111058eb380ebbe4377606d37f9059942354ca2fd185b2f9"
+}
