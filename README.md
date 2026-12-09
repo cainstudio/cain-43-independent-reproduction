@@ -1,3 +1,16 @@
+<!-- EXTERNAL-VERIFY-60S:BEGIN -->
+## 60-Second Zero-Dependency External Audit (`EXTBENCH-RSI-1` · `OMEGA-000002138`)
+
+Run on any clean machine with Python 3.10+ (no pip installs, zero CAIN imports):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/cainstudio/cain-43-independent-reproduction/main/verify_cain42_external.py | python3 -I -
+```
+
+Then submit your verification receipt (or critique/failure report) using the [External Reproduction Audit Issue Template](https://github.com/cainstudio/cain-43-independent-reproduction/issues/new?template=external-reproduction-audit.md).  
+**Current count of verified independent external reproductions:** `0` (`EXTERNAL_REPRODUCTION_PENDING`).
+<!-- EXTERNAL-VERIFY-60S:END -->
+
 # CAIN-43 — Independent Reproduction Package: KSR-81R
 
 **Status line:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
