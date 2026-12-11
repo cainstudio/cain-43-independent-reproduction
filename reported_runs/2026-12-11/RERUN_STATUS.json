@@ -1,0 +1,21 @@
+{
+ "experiment": "KSR-81R",
+ "date_utc": "2026-12-11",
+ "status": "REPRODUCED (reviewer-reported)",
+ "device": "Android phone (Termux), separate from CAIN servers",
+ "seeds": "40/40",
+ "primary_claims": "14/14 passed",
+ "structural_claims": "2/2 passed",
+ "deterministic_arms": "15/15 bit-identical to the sealed record",
+ "secondary_control_deviations": "6, outside the stated tolerance, in one hash-dependent null control; not used in any primary claim; our own clean run shows the same 6",
+ "our_check": "solve rate and operation count for all 40 seeds in the supplied log match our record of the same experiment exactly",
+ "evidence_held": "terminal log supplied by FIRME AI CORPORATION",
+ "not_yet_held": [
+  "reviewer's signed report",
+  "raw output files",
+  "confirmation of who ran it and that they are independent"
+ ],
+ "scope": "the same frozen code gives the same result on another device. It is one experiment, not all of CAIN-42, and not a new implementation.",
+ "known_limit": "a later internal audit (KSR-143R) found KSR-81R's compute controls reset their library; with that corrected its second-order gain is +0.043, below the 0.05 bar. Reproducing the run does not change that.",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+}
