@@ -1,14 +1,15 @@
 {
   "schema": "cain43.reproduction_status.v1",
-  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
-  "as_of_utc": "2026-12-08",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "as_of_utc": "2026-12-15",
   "experiment": {
     "id": "KSR-81R",
     "title": "Autonomous micro-IR primitive invention and recursive meta-improvement",
     "frozen_engine_sha256_manifest": "spec/ENGINE_SHA256.json",
     "sealed_record": "data/sealed/",
     "sealed_record_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
-    "sealed_omega_label": "OMEGA-000002034"
+    "sealed_omega_label": "OMEGA-000002034",
+    "scientific_correction_2026_12_15": "KSR-143R found KSR-81R's P7/P8/P13 compute controls reset their library; with the library kept (40 fresh seeds, 1.001x compute), the recursive lead was +0.0433 (95% CI +0.0208 to +0.0659), below the 0.05 bar. Reproducing frozen KSR-81R reproduces both the sealed 14/14 contrasts and that control defect."
   },
   "classes_are_separate_and_never_merged": true,
   "classifications": {
@@ -30,8 +31,38 @@
       "count_label": "1 signer-reported, scoped"
     },
     "D_independent_live_engine_reproduction": {
-      "count": 0,
-      "scope": "None. No unaffiliated researcher has executed the frozen engine in an independently controlled environment and published a signed attestation with logs, raw output, evaluator output, deviations and conclusion."
+      "signed_attestations_verified": 1,
+      "fully_archived_with_raw_bundle": 0,
+      "unsigned_reported_reruns": 1,
+      "count": 1,
+      "count_label": "1 signed external attestation verified (11/11 Ed25519; raw seed bundle & logs pending Zenodo upload) + 1 earlier unsigned reported re-run (2026-12-11)",
+      "entries": [
+        {
+          "date_utc": "2026-12-15",
+          "researcher": "Darla Brown",
+          "affiliation": "Independent (self-declared in signed attestation)",
+          "public_key_ed25519_b64": "dIj50sldHD+gXRtz8M6NHG3/z/Fo2ZamemELJPeYX7c=",
+          "zenodo_doi": "10.5281/zenodo.25246277",
+          "zenodo_url": "https://zenodo.org/records/25246277",
+          "environment": "Android-16-aarch64-64bit (Termux, Python 3.14.10, 4 workers, 775.1s)",
+          "verdict": "REPRODUCED",
+          "claims": "14/14 primary, 2/2 structural, 0 determinism mismatches over 40 seeds, 6 disclosed secondary null-control deviations (within_tolerance=False)",
+          "attestation_verification": "11/11 PASS (verify_attestation.py); digest-to-attestation hashes match (ATTESTATION.json, reproduction_dir_sha256, evaluation_json_sha256)",
+          "archival_gap": "Zenodo 25246277 currently hosts ATTESTATION.json and Darla_Brown_DIGEST.sha256 only; raw seed JSONs, EVALUATION.json, REPRODUCTION_REPORT.md, logs, termux_patch.diff, and zip bundle (reported SHA-256 101c43f071a01b60f35075b8aa920f62b825aaf77ed08adbf008341614dfb654) are pending upload to Zenodo.",
+          "record_path": "external_reproductions/2026-12-15-darla-brown/"
+        },
+        {
+          "date_utc": "2026-12-11",
+          "researcher": "Unidentified (reported via FIRME AI CORPORATION)",
+          "signed": false,
+          "environment": "Android phone (Termux)",
+          "verdict": "REPRODUCED (reviewer-reported, unsigned)",
+          "claims": "40/40 seeds, 14/14 primary, 2/2 structural, 15/15 deterministic arms bit-identical, 6 secondary null-control deviations",
+          "counted_as_verified_independent": false,
+          "record_path": "reported_runs/2026-12-11/"
+        }
+      ],
+      "scope": "Frozen KSR-81R engine live execution on independent hardware (Android/Termux aarch64). Does not cover canonical CAIN-42 or establish Class-E independent scientific replication."
     },
     "E_independent_scientific_replication": {
       "count": 0,
@@ -52,15 +83,16 @@
   ],
   "open_reproduction_invitations": {
     "status": "open",
-    "accepted_by_unaffiliated_researcher": false,
+    "accepted_by_unaffiliated_researcher": true,
     "document": "INVITATION.md"
   },
   "verified_independent_counts": {
     "external_review_attestations": 0,
     "offline_artifact_verifications": 0,
     "independent_statistical_reanalyses": 0,
-    "independent_live_engine_reproductions": 0,
+    "signed_external_live_engine_attestations_verified": 1,
+    "fully_archived_independent_live_engine_reproductions": 0,
     "independent_scientific_replications": 0,
-    "note": "The single scoped attestation is signed and its signature verifies, but the ledger's independence assessment is NOT ESTABLISHED. Counts of verified independent work are therefore zero."
+    "note": "Darla Brown's 2026-12-15 Ed25519 attestation (Zenodo 10.5281/zenodo.25246277) passes 11/11 checks in attestation/verify_attestation.py and cryptographically matches Darla_Brown_DIGEST.sha256; full Class-D archival completeness awaits Zenodo upload of the raw seed bundle, EVALUATION.json, logs, and termux_patch.diff, and researcher non-affiliation is self-declared in the signed attestation. Amanda's 2026-12-07 offline review attestation has unverified independence, and the 2026-12-11 re-run log is unsigned. Independent Class-E scientific replications remain 0."
   }
 }

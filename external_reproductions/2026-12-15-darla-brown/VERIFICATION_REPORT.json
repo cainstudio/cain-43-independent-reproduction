@@ -1,0 +1,109 @@
+{
+  "schema": "cain43.external_reproduction_verification.v1",
+  "verified_at_utc": "2026-12-15T16:51:22Z",
+  "experiment_id": "KSR-81R",
+  "evidence_class": "D (signed external live frozen-engine reproduction attestation; raw bundle upload pending on Zenodo)",
+  "scientific_replication_class_e": false,
+  "researcher": {
+    "name": "Darla Brown",
+    "affiliation": "Independent",
+    "public_key_ed25519_b64": "dIj50sldHD+gXRtz8M6NHG3/z/Fo2ZamemELJPeYX7c=",
+    "independence_status": "self_declared_in_signed_attestation; not independently verified by third-party identity authority"
+  },
+  "zenodo_record": {
+    "record_id": 25246277,
+    "concept_recid": 25246276,
+    "doi": "10.5281/zenodo.25246277",
+    "url": "https://zenodo.org/records/25246277",
+    "title": "CAIN-42 3RD PARTY INDEPENDENT EXTERNAL REPRODUCTION and AUDIT",
+    "created_utc": "2026-12-15T16:22:39.036060+00:00",
+    "license": "cc-by-4.0",
+    "files_currently_published_on_zenodo": [
+      {
+        "key": "Darla_Brown_DIGEST.sha256",
+        "size": 5084,
+        "checksum": "md5:5512363a4d7bb760aa2398db2edfd189"
+      },
+      {
+        "key": "ATTESTATION.json",
+        "size": 3243,
+        "checksum": "md5:36ed59bb07ffcd5de760803808069e66"
+      }
+    ]
+  },
+  "archived_files_sha256": {
+    "ATTESTATION.json": "07cf8e87db67177cca500fa2cd76fe4751c07b9ca88b317e5aea0f3356776bbc",
+    "Darla_Brown_DIGEST.sha256": "0f98935095d1f1e171b4abdc39f51e8cfe55987089cada452c5d8a8e3374cee3"
+  },
+  "reported_bundle_sha256_from_researcher_log": {
+    "filename": "ksr81r-reproduction-darla-brown.zip",
+    "sha256": "101c43f071a01b60f35075b8aa920f62b825aaf77ed08adbf008341614dfb654",
+    "uploaded_to_zenodo_25246277": false
+  },
+  "cryptographic_checks": {
+    "verify_attestation_py": "11/11 PASS -> VALID ATTESTATION",
+    "attestation_sha256_matches_digest": true,
+    "reproduction_dir_sha256_recomputed_from_digest_matches_attestation": true,
+    "reproduction_dir_sha256": "ff18ed6f71a431e9b365651c3d44dad70352a31189437b93742ae6a444151fc5",
+    "evaluation_json_sha256_matches_digest": true,
+    "evaluation_json_sha256": "8bcee4762e8d99db158b1b8b940b945558f1052c6225ae3be3545b0a91a0a864",
+    "git_commit_present_in_repo": true,
+    "git_commit": "a33ac0a48b125eaa810ad86d9411a6718c3bc6f0",
+    "engine_hashes_all_7_match_spec": true,
+    "signing_key_not_in_cain_blocklist": true,
+    "digest_self_entry_sha256": "7a44e69894d1e99ebb8e9bc6436b602ad539adc420ea6d9a86708186859cc069"
+  },
+  "execution_summary": {
+    "environment": {
+      "os": "Android-16-aarch64-64bit",
+      "arch": "aarch64",
+      "python": "3.14.10",
+      "cpu_count": 8,
+      "container_digest": null
+    },
+    "execution": {
+      "started_utc": "2026-12-15T14:53:17Z",
+      "finished_utc": "2026-12-15T15:06:12Z",
+      "command": "python3 /data/data/com.termux/files/home/cain-43-independent-reproduction/engine/run_frozen.py --workers 4 --out results/reproduction",
+      "wall_s": 775.1
+    },
+    "results": {
+      "reproduction_dir_sha256": "ff18ed6f71a431e9b365651c3d44dad70352a31189437b93742ae6a444151fc5",
+      "evaluation_json_sha256": "8bcee4762e8d99db158b1b8b940b945558f1052c6225ae3be3545b0a91a0a864",
+      "evaluation_verdict": "REPRODUCED",
+      "primary_claims_passed": 14,
+      "primary_claims_total": 14,
+      "structural_claims_passed": 2,
+      "determinism_mismatches": 0,
+      "disclosed_secondary_deviations": 6,
+      "secondary_control_within_tolerance": false
+    },
+    "reported_adversarial_tamper_checks": "11/11 (per researcher report; evaluator/adversarial_tests.py lines 42, 56, 111 patched os.link -> shutil.copy2 for Termux; frozen engine unchanged)"
+  },
+  "archival_completeness_gaps": [
+    "Zenodo record 25246277 currently contains only ATTESTATION.json (3,243 B) and Darla_Brown_DIGEST.sha256 (5,084 B).",
+    "The remaining 49 files hashed in Darla_Brown_DIGEST.sha256 (ksr81r-reproduction-darla-brown.zip, 40 raw seed_*.json files, RUN_MANIFEST.json, EVALUATION.json, REPRODUCTION_REPORT.md, termux_patch.diff, run.log, evaluate.log, verify_frozen.log, adversarial.log, environment.txt) are not yet published on Zenodo 25246277.",
+    "Full Class-D archival completeness under docs/SIGNED_EVIDENCE.md (items 6-10) requires uploading those remaining artifacts in a Zenodo version update so independent third parties can inspect raw rows, logs, and termux_patch.diff directly."
+  ],
+  "scientific_scope_and_correction": {
+    "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+    "scope": "Covers frozen KSR-81R engine snapshot only. Does not test private canonical CAIN-42, does not establish AGI, Level E, or general RSI, and is not a Class-E independent scientific replication.",
+    "ksr81r_correction_2026_12_15": "KSR-143R (15 Dec 2026) showed KSR-81R's P7/P8/P13 compute controls reset their library; with the library kept over 40 fresh seeds at 1.001x compute, the recursive lead was +0.0433 (95% CI +0.0208 to +0.0659), below the 0.05 bar. Reproducing frozen KSR-81R reproduces both the sealed 14/14 contrasts and that control defect."
+  },
+  "verify_attestation_stdout": [
+    "[PASS] schema: cain43.reproduction_attestation.v1",
+    "[PASS] experiment_id: KSR-81R",
+    "[PASS] signed_payload_sha256: payload hash matches",
+    "[PASS] public_key_matches_researcher: signature key equals declared researcher key",
+    "[PASS] not_cain_own_key: signing key is not a known CAIN pinned key",
+    "[PASS] ed25519_signature: valid",
+    "[PASS] engine_hashes_match_frozen_snapshot: mismatched=[]",
+    "[PASS] conclusion_equals_evaluator_verdict: verdict=REPRODUCED conclusion=REPRODUCED",
+    "[PASS] reproduced_claim_consistency: 14/14 claims, 0 deterministic mismatches",
+    "[PASS] secondary_control_disclosed: disclosed_secondary_deviations=6, within_tolerance=False",
+    "[PASS] independence_declaration_present: 199 chars",
+    "",
+    "SUMMARY: 11/11 -> VALID ATTESTATION",
+    "Note: a valid signature proves who signed this record. It does not prove the scientific claim by itself; read the raw output, evaluator report and deviations."
+  ]
+}
