@@ -1,5 +1,12 @@
 # Checksum notes
 
+**Update, later on 16 December 2026:** `spec/PACKAGE_MANIFEST.sha256` was regenerated and now covers every file in this repository except itself. `make verify-package` passes. The earlier list is kept unchanged as [`spec/PACKAGE_MANIFEST_2026-12-08.sha256`](spec/PACKAGE_MANIFEST_2026-12-08.sha256).
+
+- `README.md` and `STATUS.json` had been updated after the earlier list was made. No other listed file that is here had changed.
+- Three run logs in `results/internal_cleanroom/logs/` were never uploaded (`.gitignore` skips `logs/`), and no copy has been found. Only the earlier list names them, so their checksums stay on record but cannot be tested.
+
+The notes below, and `CHECKSUM_GAPS.csv`, describe the **earlier** list.
+
 Checked 16 December 2026 at commit `b44ffa1`, as part of an internal check of every checksum list in the public CAIN-42 repositories.
 
 Some checksum lists here name files that are not in this repository, or whose contents differ from the listed checksum. The lists and the files have been left exactly as they were. This note only records the differences.
