@@ -82,8 +82,7 @@ def main() -> int:
         receipt["receipt_sha256"] = hashlib.sha256(
             json.dumps(receipt, sort_keys=True, separators=(",", ":")).encode("utf-8")
         ).hexdigest()
-        print("
-=== COPY-PASTEABLE EXTERNAL VERIFICATION RECEIPT ===")
+        print("\n=== COPY-PASTEABLE EXTERNAL VERIFICATION RECEIPT ===")
         print(json.dumps(receipt, indent=2))
         return 0 if (r.returncode == 0 and seal_ok) else 1
 
