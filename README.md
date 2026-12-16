@@ -8,7 +8,7 @@ curl -fsSL https://raw.githubusercontent.com/cainstudio/cain-43-independent-repr
 ```
 
 Then submit your verification receipt (or critique/failure report) using the [External Reproduction Audit Issue Template](https://github.com/cainstudio/cain-43-independent-reproduction/issues/new?template=external-reproduction-audit.md).  
-**Current count of verified signed external KSR-81R live-engine attestations:** `1` ([Darla Brown, 2026-12-15, Zenodo `10.5281/zenodo.25246277`](external_reproductions/2026-12-15-darla-brown/README.md), Ed25519 `11/11` PASS; raw bundle upload pending on Zenodo) · **Earlier unsigned reported re-runs:** `1` ([2026-12-11](reported_runs/2026-12-11/README.md)) · **Independent Class-E scientific replications:** `0`.
+**Current count of verified signed external KSR-81R live-engine attestations:** `1` ([Darla Brown, 2026-12-15, Zenodo `10.5281/zenodo.25246277`](external_reproductions/2026-12-15-darla-brown/README.md), Ed25519 `11/11` PASS; raw bundle upload pending on Zenodo) · **Earlier unsigned reported re-runs:** `1` ([2026-12-11](reported_runs/2026-12-11/README.md)) · **Independent Class-E scientific replication:** still open.
 <!-- EXTERNAL-VERIFY-60S:END -->
 
 # CAIN-43 — Independent Reproduction Package: KSR-81R
@@ -24,10 +24,10 @@ This repository is the standalone frozen-engine reproduction kit for KSR-81R and
 | Evidence class | Count | Scope |
 |---|---:|---|
 | A. External reviewer attestations | **1** | Amanda (`1amanda-ctrl`), Ed25519, 47 deterministic offline checks (3 packaging + 34 bundle + 10 KSR-84R replay), 2026-12-07. **Independence unverified** by the ledger's own assessment. Does **not** include source-level live engine execution. |
-| B. Offline artifact verifications | **1 signer-reported** | Same attestation: SHA-256 manifests, Merkle roots, Ed25519 seals, published raw rows. **0 verified independent.** |
-| C. Statistical reanalyses reported in a scoped attestation | **1 signer-reported** | Same attestation: recomputation of published contrasts from frozen raw data. **0 verified independent.** |
+| B. Offline artifact verifications | **1 signer-reported** | Same attestation: SHA-256 manifests, Merkle roots, Ed25519 seals, published raw rows. **Independence not verified.** |
+| C. Statistical reanalyses reported in a scoped attestation | **1 signer-reported** | Same attestation: recomputation of published contrasts from frozen raw data. **Independence not verified.** |
 | **D. External live frozen-engine reproductions (KSR-81R)** | **1 signed attestation verified** (+ 1 unsigned reported) | **Darla Brown** (Independent, unaffiliated — self-declared), 2026-12-15, Android/Termux `aarch64`, Python 3.14.10, `775.1 s`: **`REPRODUCED`** (`14/14` primary, `2/2` structural, `0` determinism mismatches over 40 seeds, `6` disclosed secondary null-control deviations, `11/11` tamper checks with disclosed `os.link` -> `shutil.copy2` Termux patch in `evaluator/adversarial_tests.py`; frozen engine unchanged). Ed25519 attestation (`dIj50sldHD+gXRtz8M6NHG3/z/Fo2ZamemELJPeYX7c=`) passes `11/11` in `attestation/verify_attestation.py` and cryptographically matches `Darla_Brown_DIGEST.sha256` ([Zenodo `10.5281/zenodo.25246277`](https://zenodo.org/records/25246277) · [verification record](external_reproductions/2026-12-15-darla-brown/README.md)). **Archival gap:** Zenodo `25246277` currently hosts `ATTESTATION.json` and `Darla_Brown_DIGEST.sha256` only; the zip bundle (`sha256 101c43f0…`), raw seed JSONs, `EVALUATION.json`, logs, and `termux_patch.diff` are pending upload to Zenodo. Separately, an earlier **unsigned** Android/Termux terminal log (`2026-12-11`, `40/40` seeds, `14/14` primary) is archived in [`reported_runs/2026-12-11/`](reported_runs/2026-12-11/README.md) and is not counted as verified independent. |
-| **E. Independent scientific replications** | **0** | No unaffiliated researcher has independently implemented the experiment and generated new evidence for the hypothesis. |
+| **E. Independent scientific replications** | **Still open** | No unaffiliated researcher has independently implemented the experiment and generated new evidence for the hypothesis. |
 
 An internal clean-room run by CAIN is documented in
 [`results/INTERNAL_CLEAN_ROOM_TEST.md`](results/INTERNAL_CLEAN_ROOM_TEST.md). It is a
