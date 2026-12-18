@@ -10,7 +10,7 @@
 | Verdict | `REPRODUCED`: 14/14 primary, 2/2 structural, 0 mismatches over 40 seeds | `REPRODUCED`: 14/14 primary, 2/2 structural, 0 mismatches over 40 seeds |
 | Disclosed deviations | 6, on `SHUFFLED_FAILURE_MEMORY` (seeds 1001, 1016) | 6, the same |
 | Time | engine 839.9 s | engine 706.6 s, whole script 727 s |
-| Files here | `reproduction/` — all 40 raw seed files + `RUN_MANIFEST.json`; `EVALUATION.json` | `EVALUATION.json`, `logs/` (the raw seed files of this run were not kept) |
+| Files here | `reproduction/` — all 40 raw seed files + `RUN_MANIFEST.json`; `EVALUATION.json` | `EVALUATION.json`, `run_logs/` (the raw seed files of this run were not kept) |
 
 Run A's seed files match the per-file SHA-256 sums published beforehand in [`docs/engine-audit-2026-12-18/cleanroom_logs/RAW_OUTPUT_SHA256SUMS.txt`](../../docs/engine-audit-2026-12-18/cleanroom_logs/RAW_OUTPUT_SHA256SUMS.txt). The seed files are not byte-identical to the sealed ones, because they record wall times; the evaluator compares the science fields, and those match on the 15 deterministic arms.
 

@@ -1,0 +1,17 @@
+QUICK INTEGRITY CHECK — CAIN-43 / KSR-81R reproduction package
+This is an integrity check. It is NOT a reproduction and NOT a scientific replication.
+
+environment: {"commit": "unknown (git not available)", "python": "3.12.7", "implementation": "CPython", "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.36", "machine": "x86_64", "cpu_count": 2}
+[PASS] python_version_3_10_plus (0.00 s): 3.12.7
+[PASS] package_manifest_sha256 (0.10 s): 252 files listed, missing=[] changed=[]
+[PASS] no_unlisted_files (0.06 s): 0 file(s) not in the manifest [] (results/, logs/, .git/ are ignored)
+[PASS] verify_frozen (0.50 s): rc=0 SUMMARY: 10/10 checks passed -> FROZEN ARTIFACTS VERIFIED
+[PASS] recompute_sealed_statistics (0.64 s): rc=0 SUMMARY: 15/15 checks passed -> VERIFIED
+[PASS] evaluator_rejects_tampering (6.87 s): rc=0 SUMMARY: 11/11 adversarial checks passed
+[PASS] self_tamper_rejected (3.33 s): raw_seed_byte_flip=rejected, raw_seed_missing=rejected, engine_source_edit=rejected, sealed_statistics_edit=rejected, package_manifest_detects_doc_edit=rejected, unlisted_added_file=rejected
+
+receipt: logs/QUICK_VERIFY.json
+time: 11.5 s (target 30 s: met)
+commit: unknown (git not available)
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED
+QUICK INTEGRITY CHECK: PASS (7/7 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine
