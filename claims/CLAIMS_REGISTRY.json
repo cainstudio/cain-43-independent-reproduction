@@ -128,7 +128,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run by Darla Brown (2026-12-15, 14/14; signed, self-declared independent).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r KSR-143R code, seeds and rows are public at https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528/research/KSR-143R (atlas main ff4b528). The original per-seed rows were not kept; the rows were regenerated on 18 Dec 2026 with the original runner on the public engine, and they reproduce every number of the original report (139/139 checks within 1e-9, including +0.0433 and the verdict). Check: python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R (internal, not independent)."
     },
     {
       "id": "KSR81R-P8",
@@ -146,7 +146,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run by Darla Brown (2026-12-15, 14/14; signed, self-declared independent).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r KSR-143R code, seeds and rows are public at https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528/research/KSR-143R (atlas main ff4b528). The original per-seed rows were not kept; the rows were regenerated on 18 Dec 2026 with the original runner on the public engine, and they reproduce every number of the original report (139/139 checks within 1e-9, including +0.0433 and the verdict). Check: python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R (internal, not independent)."
     },
     {
       "id": "KSR81R-P9",
@@ -236,7 +236,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run by Darla Brown (2026-12-15, 14/14; signed, self-declared independent).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r KSR-143R code, seeds and rows are public at https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528/research/KSR-143R (atlas main ff4b528). The original per-seed rows were not kept; the rows were regenerated on 18 Dec 2026 with the original runner on the public engine, and they reproduce every number of the original report (139/139 checks within 1e-9, including +0.0433 and the verdict). Check: python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R (internal, not independent)."
     },
     {
       "id": "KSR81R-P14",
@@ -318,11 +318,11 @@
         "STATUS.json",
         "README.md"
       ],
-      "verify_command": "Read the correction and KSR-143R; no single command establishes this",
-      "expected_result": "Status stays NOT ESTABLISHED until a preregistered equal-compute test passes its bar and is replicated",
-      "limitations": "KSR-81R's second-order contrasts (P7/P8/P13) are invalidated by the library-reset defect; KSR-143R found no gain above the bar. The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider.",
+      "verify_command": "python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R (in cain42-rsi-evidence-atlas); expect ALL CHECKS PASSED",
+      "expected_result": "KSR-143R: +0.0433 (95% CI +0.0208 to +0.0659) at 1.001x compute, below the 0.05 bar; verdict NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Status stays NOT ESTABLISHED",
+      "limitations": "KSR-81R's second-order contrasts (P7/P8/P13) are invalidated by the library-reset defect; KSR-143R found no gain above the bar. KSR-143R code, seeds and rows are public at https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528/research/KSR-143R (atlas main ff4b528). The original per-seed rows were not kept; the rows were regenerated on 18 Dec 2026 with the original runner on the public engine, and they reproduce every number of the original report (139/139 checks within 1e-9, including +0.0433 and the verdict). Check: python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R (internal, not independent).",
       "independent_replication_status": "None.",
-      "last_verified_utc": "2026-12-18"
+      "last_verified_utc": "2026-12-18 (KSR-143R verifier on a fresh clone of atlas ff4b528: ALL CHECKS PASSED)"
     },
     {
       "id": "RSI-COMPOUNDING",
