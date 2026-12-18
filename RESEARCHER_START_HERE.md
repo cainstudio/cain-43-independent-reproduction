@@ -42,7 +42,7 @@ Windows or no `sh`: `python -I tools/verify_quick.py`.
 
 ## Who has checked this so far
 
-- **Darla Brown** signed an Ed25519 attestation of a live re-run of this frozen engine on Android/Termux (15 Dec 2026): `REPRODUCED`, 14/14 primary, 2/2 structural; the signature verifies 11/11 ([record](external_reproductions/2026-12-15-darla-brown/README.md), [Zenodo](https://zenodo.org/records/25246277)). Non-affiliation is self-declared; the raw seed bundle is not yet on Zenodo.
+- **Darla Brown** (signed, self-declared independent) signed an Ed25519 attestation of a live re-run of this frozen engine on Android/Termux (15 Dec 2026): `REPRODUCED`, 14/14 primary, 2/2 structural; the signature verifies 11/11 ([record](external_reproductions/2026-12-15-darla-brown/README.md), [Zenodo](https://zenodo.org/records/25246277)). Her independence is self-declared, not verified by CAIN; the raw seed bundle is not yet on Zenodo.
 - **Amanda** signed a paid offline review of published files in 100 CAIN repositories (not this engine run): [ledger](https://github.com/cainstudio/cain-42-external-review-ledger).
 - CAIN's own clean-room runs are packaging tests and are **not** counted as independent.
 - **Nobody outside CAIN has yet independently re-implemented the experiment** or produced new evidence for the recursion hypothesis. That is the open invitation.

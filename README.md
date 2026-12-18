@@ -23,7 +23,7 @@ The quick check is **integrity only**. The full run is an **engine reproduction*
 | Latest real check results (commit, time, output) | [VERIFICATION_STATUS.md](VERIFICATION_STATUS.md) |
 | Limits · trust boundaries | [EXPERIMENTAL_LIMITATIONS.md](EXPERIMENTAL_LIMITATIONS.md) · [SECURITY_AND_TRUST_BOUNDARIES.md](SECURITY_AND_TRUST_BOUNDARIES.md) |
 | Challenge it with your own targets | [INDEPENDENT_REPLICATION_PROTOCOL.md](INDEPENDENT_REPLICATION_PROTOCOL.md) · [REPRODUCE_AND_REPORT.md](REPRODUCE_AND_REPORT.md) · [report template](INDEPENDENT_REVIEW_TEMPLATE.md) |
-| Outside checks so far | Darla Brown: signed re-run of this frozen engine, 14/14 (non-affiliation self-declared) · Amanda: signed paid offline review of other CAIN files · no independent scientific replication yet |
+| Outside checks so far | Darla Brown: signed, self-declared independent re-run of this frozen engine, 14/14 · Amanda: signed paid offline review of other CAIN files · no independent scientific replication yet |
 <!-- START-HERE:END -->
 
 <!-- EXTERNAL-VERIFY-60S:BEGIN -->

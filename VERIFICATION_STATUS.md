@@ -32,7 +32,7 @@ Negative tests on damaged copies (same machine): one appended byte in `data/seal
 
 | Date | Who | Result | Notes |
 |---|---|---|---|
-| 2026-12-15 | Darla Brown | `REPRODUCED`, 14/14, 2/2, 775 s on 4 workers, Android/Termux aarch64, Python 3.14.10 | Signed Ed25519 attestation verifies 11/11 ([record](external_reproductions/2026-12-15-darla-brown/README.md)); non-affiliation self-declared; raw bundle not yet on Zenodo |
+| 2026-12-15 | Darla Brown | `REPRODUCED`, 14/14, 2/2, 775 s on 4 workers, Android/Termux aarch64, Python 3.14.10 | Signed Ed25519 attestation verifies 11/11 ([record](external_reproductions/2026-12-15-darla-brown/README.md)); signed, self-declared independent; raw bundle not yet on Zenodo |
 
 ## GitHub Actions
 

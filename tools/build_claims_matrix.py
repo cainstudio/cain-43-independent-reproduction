@@ -48,7 +48,7 @@ def render(reg):
     for k in CLASSES:
         n = sum(c['classification'] == k for c in reg['claims'])
         if k == "INDEPENDENTLY REPRODUCED" and n == 0:
-            L.append(f"| {k} | none yet — see the [ledger of outside checks](#ledger-of-outside-checks-kept-separate-from-the-claims) (Darla Brown's signed engine re-run, independence self-declared) |")
+            L.append(f"| {k} | none yet — see the [ledger of outside checks](#ledger-of-outside-checks-kept-separate-from-the-claims) (Darla Brown's engine re-run: signed, self-declared independent) |")
         else:
             L.append(f"| {k} | {n} |")
     L += ["", "## Claims", "",
