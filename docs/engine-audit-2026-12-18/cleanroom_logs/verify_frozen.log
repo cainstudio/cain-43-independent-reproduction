@@ -1,0 +1,16 @@
+[PASS] engine_hashes_match: files=7 bad=[]
+[PASS] sealed_required_files: missing=[]
+[PASS] sealed_manifest_all_match: entries=66 bad=[]
+[PASS] sealed_merkle_root: got=b1b436f131f69e78 expected=b1b436f131f69e78
+[PASS] prereg_lock: sha256=55475a35a52827d3
+[PASS] raw_seed_files_40: found=40
+[PASS] raw_seed_ids_exact: n=40 min=1000 max=1039
+[PASS] evaluator_does_not_import_engine: files=3 offenders=[]
+[PASS] public_counters_not_inflated: {"external_review_attestations": 1, "external_review_independence_verified": false, "external_review_scope": "Amanda (1amanda-ctrl), Ed25519 attestation over 47 deterministic offline checks; does not include source-level live engine execution", "independent_live_engine_reproductions": 0, "independent_scientific_replications": 0, "offline_artifact_verifications_signer_reported_scoped": 1, "statistical_reanalyses_signer_reported_scoped": 1, "verified_independent_offline_artifact_verifications": 0, "verified_independent_statistical_reanalyses": 0}
+[PASS] status_line_present: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+
+SUMMARY: 10/10 checks passed -> FROZEN ARTIFACTS VERIFIED
+
+real	0m1.055s
+user	0m0.028s
+sys	0m0.018s

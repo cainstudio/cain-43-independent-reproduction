@@ -10,7 +10,7 @@ This repository lets anyone rerun one CAIN-42 recursive-self-improvement experim
 ```bash
 git clone https://github.com/cainstudio/cain-43-independent-reproduction.git
 cd cain-43-independent-reproduction
-./VERIFY_QUICK.sh            # integrity check, measured 10.3 s; last line: QUICK INTEGRITY CHECK: PASS (6/6 steps)
+./VERIFY_QUICK.sh            # integrity check, measured 10.3 s; last line: QUICK INTEGRITY CHECK: PASS (7/7 steps)
 WORKERS=4 ./VERIFY_FULL.sh   # full engine reproduction; last line: FULL REPRODUCTION VERDICT: REPRODUCED
 ```
 

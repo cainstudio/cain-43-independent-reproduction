@@ -1,0 +1,12 @@
+verdict: REPRODUCED
+reason:  All 14 preregistered primary claims pass in independently generated raw data; the 15 deterministic arms are bit-identical to the sealed record; the 16th hash-dependent null control is disclosed with 6 secondary-control deviation(s) that are reported but not used in any primary claim; recomputed statistics match the sealed statistics within preregistered tolerance.
+determinism: PASS (0 mismatches over 40 seeds; 6 disclosed secondary-control deviations, within_tolerance=False)
+primary claims: 14/14 pass
+structural claims: 2/2 pass
+sealed statistics: MATCH
+report: /out/EVALUATION.json
+
+real	0m2.030s
+user	0m0.033s
+sys	0m0.025s
+rc=0

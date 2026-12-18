@@ -9,7 +9,8 @@ engine import, no pip packages. Target: under 30 seconds.
 What it does, in order:
   1. Records the environment and the exact git commit (if .git is present).
   2. Checks every file listed in spec/PACKAGE_MANIFEST.sha256 (SHA-256; missing
-     or changed file = failure).
+     or changed file = failure), and fails on files the manifest does not list
+     (results/, logs/ and .git/ are ignored).
   3. Runs evaluator/verify_frozen.py (engine hashes, sealed manifest, Merkle root,
      preregistration lock, 40 raw seeds).
   4. Runs reference/verify_ksr81r_offline.py on data/sealed (recomputes the 14
@@ -17,7 +18,7 @@ What it does, in order:
   5. Runs evaluator/adversarial_tests.py (11 tamper/missing/duplicate rejections
      by the independent evaluator).
   6. Self-tamper test: copies the package to a temporary folder, damages it in
-     four ways, and requires every damaged copy to be REJECTED.
+     six ways, and requires every damaged copy to be REJECTED.
 
 Exit code 0 only if every step passes. Any failure, missing file or skipped step
 gives a nonzero exit code.
@@ -79,6 +80,25 @@ def manifest_check(root: Path) -> tuple[bool, str]:
             changed.append(rel)
     ok = n > 0 and not missing and not changed
     return ok, f"{n} files listed, missing={missing[:5]}{'...' if len(missing) > 5 else ''} changed={changed[:5]}{'...' if len(changed) > 5 else ''}"
+
+
+ALLOWED_UNLISTED = {"spec/PACKAGE_MANIFEST.sha256", "VERIFICATION_STATUS.md"}
+SKIP_DIRS = {".git", "results", "logs", "__pycache__", ".pytest_cache"}
+
+
+def unlisted_files(root: Path) -> list[str]:
+    """Files in the package that the manifest does not list (an added file is a change too)."""
+    listed = {l.split(None, 1)[1].lstrip("*").strip()
+              for l in (root / "spec" / "PACKAGE_MANIFEST.sha256").read_text().splitlines() if l.strip()}
+    extra = []
+    for p in root.rglob("*"):
+        rel = p.relative_to(root)
+        if p.is_dir() or any(part in SKIP_DIRS for part in rel.parts) or p.suffix == ".pyc":
+            continue
+        r = rel.as_posix()
+        if r not in listed and r not in ALLOWED_UNLISTED:
+            extra.append(r)
+    return sorted(extra)
 
 
 def run_py(root: Path, *args: str, timeout: int = 120) -> tuple[int, str]:
@@ -143,6 +163,10 @@ def self_tamper(root: Path) -> tuple[bool, str]:
         with (d / "docs/KNOWN_LIMITATIONS.md").open("a") as fh:
             fh.write("\nAll claims proven.\n")
         cases.append(("package_manifest_detects_doc_edit", not manifest_check(d)[0]))
+        # f) an added file that the manifest does not list
+        d = fresh("added_file")
+        (d / "cain/ksr81r/extra.py").write_text("x = 1\n")
+        cases.append(("unlisted_added_file", bool(unlisted_files(d))))
     ok = all(c[1] for c in cases)
     return ok, ", ".join(f"{n}={'rejected' if r else 'NOT REJECTED'}" for n, r in cases)
 
@@ -167,6 +191,12 @@ def main() -> int:
     step("package_manifest_sha256", ok, det, time.perf_counter() - t)
 
     t = time.perf_counter()
+    extra = unlisted_files(ROOT)
+    step("no_unlisted_files", not extra,
+         f"{len(extra)} file(s) not in the manifest {extra[:5]} (results/, logs/, .git/ are ignored)",
+         time.perf_counter() - t)
+
+    t = time.perf_counter()
     rc, s = run_py(ROOT, "evaluator/verify_frozen.py")
     step("verify_frozen", rc == 0 and "10/10" in s, f"rc={rc} {s}", time.perf_counter() - t)
 
@@ -184,7 +214,7 @@ def main() -> int:
 
     total = time.perf_counter() - t0
     passed = sum(r["pass"] for r in results)
-    all_ok = passed == len(results) == 6
+    all_ok = passed == len(results) == 7
     receipt = {
         "schema": "cain43.quick_integrity_check.v1",
         "kind": "QUICK INTEGRITY CHECK (not a reproduction, not a replication)",

@@ -25,9 +25,9 @@ git rev-parse HEAD            # write this down; it goes in your report
 ./VERIFY_QUICK.sh
 ```
 
-Expected last line: `QUICK INTEGRITY CHECK: PASS (6/6 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine`. Exit code 0. A receipt is written to `logs/QUICK_VERIFY.json`.
+Expected last line: `QUICK INTEGRITY CHECK: PASS (7/7 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine`. Exit code 0. A receipt is written to `logs/QUICK_VERIFY.json`.
 
-Six steps: Python version · the files listed in `spec/PACKAGE_MANIFEST.sha256` · `evaluator/verify_frozen.py` 10/10 · `reference/verify_ksr81r_offline.py data/sealed` 15/15 (recomputes 14 primary + 12 secondary contrasts from raw rows) · `evaluator/adversarial_tests.py` 11/11 · self-tamper test (a byte flip in a raw seed, a deleted seed, an edited engine file, an edited statistic and an edited document must all be rejected).
+Seven steps: Python version · the files listed in `spec/PACKAGE_MANIFEST.sha256` · no files the manifest does not list · `evaluator/verify_frozen.py` 10/10 · `reference/verify_ksr81r_offline.py data/sealed` 15/15 (recomputes 14 primary + 12 secondary contrasts from raw rows) · `evaluator/adversarial_tests.py` 11/11 · self-tamper test (a byte flip in a raw seed, a deleted seed, an edited engine file, an edited statistic, an edited document and an added file must all be rejected).
 
 ## 3. Full reproduction
 

@@ -7,9 +7,14 @@
 | Frozen KSR-81R engine snapshot (6 Python files) | `cain/ksr81r/` | `LICENSE-CODE`: CAIN-43 Research Reproduction License — non-commercial, reproduction and verification only. **Source-available, not OSI open source.** |
 | Evaluator, verifiers, runner, tools, docs, sealed record | everything else | The repository's `LICENSE` file is Apache-2.0 (this is what GitHub displays). Older text in `README.md` says documents are CC BY 4.0. **This conflict is unresolved and needs the owner's decision**; until then treat code outside `cain/` as Apache-2.0 and documents as available under at least CC BY 4.0. |
 
+**Second licence conflict (found 18 Dec 2026, internal engine audit):** the same six engine files and the original runner are also public under Apache-2.0 in [`cain42-external-replication-kit-2026-12-14`](https://github.com/cainstudio/cain42-external-replication-kit-2026-12-14) (commit `37fc406`). So `NOTICE.md`'s statement that the engine is released here only under the research licence is out of date. Which licence governs is the owner's decision; neither licence file has been changed.
+
+The six shipped engine files match the source hashes recorded in the preregistration and the private canonical source (checked file by file in the internal audit). `engine/run_frozen.py` replaces the original `run_confirm.py`; it makes the same per-seed call and adds `PYTHONHASHSEED=0`.
+
 ## What is not public
 
-- The canonical CAIN-42 engine (private `cainstudio/cain-42-ksr81r-autonomous-invention`), the current development engine, its operator library and private evaluator.
+- The canonical CAIN-42 engine repository (private `cainstudio/cain-42-ksr81r-autonomous-invention`; its KSR-81R files are the ones shipped here), the current development engine, its operator library and private evaluator.
+- **The run code for KSR-143R**, the correction run that decides the equal-compute (second-order) question, was not found in any public repository on 18 Dec 2026. Its numbers can be read but not yet re-run by an outsider.
 - Product code (MCPGate, trust fabric) and production infrastructure.
 - Signing keys for CAIN's own seals. Only public keys are published.
 

@@ -128,7 +128,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
     },
     {
       "id": "KSR81R-P8",
@@ -146,7 +146,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
     },
     {
       "id": "KSR81R-P9",
@@ -236,7 +236,7 @@
       "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
       "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
       "classification": "NOT ESTABLISHED",
-      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider."
     },
     {
       "id": "KSR81R-P14",
@@ -320,7 +320,7 @@
       ],
       "verify_command": "Read the correction and KSR-143R; no single command establishes this",
       "expected_result": "Status stays NOT ESTABLISHED until a preregistered equal-compute test passes its bar and is replicated",
-      "limitations": "KSR-81R's second-order contrasts (P7/P8/P13) are invalidated by the library-reset defect; KSR-143R found no gain above the bar.",
+      "limitations": "KSR-81R's second-order contrasts (P7/P8/P13) are invalidated by the library-reset defect; KSR-143R found no gain above the bar. The KSR-143R run code is not public yet, so the correction can be read but not re-run by an outsider.",
       "independent_replication_status": "None.",
       "last_verified_utc": "2026-12-18"
     },
