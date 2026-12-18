@@ -24,7 +24,7 @@ You do not need to trust CAIN's developers. This page gets you from zero to your
 ```bash
 git clone https://github.com/cainstudio/cain-43-independent-reproduction.git
 cd cain-43-independent-reproduction
-./VERIFY_QUICK.sh        # ends with: QUICK INTEGRITY CHECK: PASS (7/7 steps)
+./VERIFY_QUICK.sh --expect-commit <sha you took from outside this repo>   # ends with: QUICK INTEGRITY CHECK: PASS (8/8 steps) — anchored ...
 WORKERS=4 ./VERIFY_FULL.sh   # ends with: FULL REPRODUCTION VERDICT: REPRODUCED
 ```
 

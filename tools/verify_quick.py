@@ -18,7 +18,17 @@ What it does, in order:
   5. Runs evaluator/adversarial_tests.py (11 tamper/missing/duplicate rejections
      by the independent evaluator).
   6. Self-tamper test: copies the package to a temporary folder, damages it in
-     six ways, and requires every damaged copy to be REJECTED.
+     eight ways, and requires every damaged copy to be REJECTED.
+  7. Source anchor: the manifest above only checks the package against ITSELF, so
+     someone who edits a file AND its manifest line passes steps 1-6. This step
+     (a) fails if the git working tree differs from the checked-out commit, and
+     (b) with --expect-commit SHA and/or --expect-manifest SHA256 (values you
+     take from OUTSIDE this package: a citation, a paper, the org profile, a
+     signed attestation) fails unless HEAD / the manifest hash equal them.
+     Without either option the result is reported as UNANCHORED.
+
+  ./VERIFY_QUICK.sh --expect-commit <40-hex sha> [--expect-manifest <sha256>]
+  (or set CAIN43_EXPECT_COMMIT / CAIN43_EXPECT_MANIFEST)
 
 Exit code 0 only if every step passes. Any failure, missing file or skipped step
 gives a nonzero exit code.
@@ -83,7 +93,12 @@ def manifest_check(root: Path) -> tuple[bool, str]:
 
 
 ALLOWED_UNLISTED = {"spec/PACKAGE_MANIFEST.sha256", "VERIFICATION_STATUS.md"}
-SKIP_DIRS = {".git", "results", "logs", "__pycache__", ".pytest_cache"}
+SKIP_DIRS = {".git", "logs", "__pycache__", ".pytest_cache"}
+# Only the run OUTPUT paths under results/ are skipped (they match .gitignore); the
+# committed evidence under results/ (e.g. results/internal_cleanroom*/) is checked.
+SKIP_RESULT_PREFIXES = ("results/reproduction/", "results/smoke/", "results/.adversarial-")
+SKIP_RESULT_FILES = {"results/EVALUATION.json", "results/SMOKE_EVALUATION.json",
+                     "results/ATTESTATION.json", "results/RUN_PROVENANCE.json"}
 
 
 def unlisted_files(root: Path) -> list[str]:
@@ -96,6 +111,9 @@ def unlisted_files(root: Path) -> list[str]:
         if p.is_dir() or any(part in SKIP_DIRS for part in rel.parts) or p.suffix == ".pyc":
             continue
         r = rel.as_posix()
+        if r.startswith(SKIP_RESULT_PREFIXES) or r in SKIP_RESULT_FILES or (
+                r.startswith("results/") and r.endswith(".log") and r.count("/") == 1):
+            continue
         if r not in listed and r not in ALLOWED_UNLISTED:
             extra.append(r)
     return sorted(extra)
@@ -121,14 +139,72 @@ def git_commit() -> str:
         return "unknown (git not available)"
 
 
+def manifest_sha(root: Path) -> str:
+    p = root / "spec" / "PACKAGE_MANIFEST.sha256"
+    return sha256(p) if p.is_file() else "missing"
+
+
+def anchor_check(root: Path, expect_commit: str, expect_manifest: str) -> tuple[bool, str, bool]:
+    """Returns (ok, detail, anchored). Fails on a dirty tree or on any expected-value mismatch."""
+    problems, notes = [], []
+    msha = manifest_sha(root)
+    notes.append(f"manifest_sha256={msha}")
+    has_git = (root / ".git").exists()
+    head = ""
+    if has_git:
+        try:
+            head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True,
+                                  text=True, timeout=10).stdout.strip()
+            dirty = subprocess.run(["git", "-C", str(root), "status", "--porcelain"], capture_output=True,
+                                   text=True, timeout=30).stdout.splitlines()
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"git failed: {e}")
+            dirty = []
+        if dirty:
+            problems.append(f"working tree differs from commit {head[:12]}: {dirty[:5]}")
+        else:
+            notes.append(f"tree clean at {head[:12]}")
+    else:
+        notes.append("no .git: tree-vs-commit check not possible")
+    if expect_commit:
+        if not has_git or not head:
+            problems.append("--expect-commit given but no git metadata to check it against")
+        elif len(expect_commit) < 12 or not head.startswith(expect_commit.lower()):
+            problems.append(f"HEAD {head[:12]} != expected commit {expect_commit[:12]}")
+        else:
+            notes.append(f"HEAD == expected commit {expect_commit[:12]}")
+    if expect_manifest:
+        if msha != expect_manifest.lower():
+            problems.append(f"manifest sha256 {msha[:12]} != expected {expect_manifest[:12]}")
+        else:
+            notes.append("manifest == expected")
+    anchored = bool(expect_commit or expect_manifest)
+    if not anchored:
+        notes.append("UNANCHORED: nothing outside the package was compared; pass --expect-commit")
+    return not problems, "; ".join(problems + notes), anchored
+
+
 def self_tamper(root: Path) -> tuple[bool, str]:
-    """Copy the package, damage it four ways, and require rejection every time."""
-    ignore = shutil.ignore_patterns(".git", "results", "logs", "__pycache__")
+    """Copy the package, damage it eight ways, and require rejection every time."""
+    def ignore(src: str, names: list[str]) -> set[str]:
+        rel = Path(src).resolve().relative_to(root.resolve()).as_posix()
+        drop = {n for n in names if n in (".git", "logs", "__pycache__", ".pytest_cache")}
+        for n in names:
+            r = f"{rel}/{n}" if rel != "." else n
+            if (r + "/").startswith(SKIP_RESULT_PREFIXES) or r in SKIP_RESULT_FILES:
+                drop.add(n)
+        return drop
+
     cases = []
     with tempfile.TemporaryDirectory(prefix="cain43-tamper-") as td:
         base = Path(td) / "pkg"
         shutil.copytree(root, base, ignore=ignore)
         (base / "results").mkdir(exist_ok=True)
+        # control: the undamaged copy must pass, or every "rejected" below is vacuous
+        if not manifest_check(base)[0] or unlisted_files(base):
+            return False, (f"CONTROL FAILED: undamaged copy does not pass the manifest "
+                           f"({manifest_check(base)[1]}; unlisted={unlisted_files(base)[:5]})")
+        cases.append(("control_undamaged_copy_passes", True))
 
         def fresh(name: str) -> Path:
             d = Path(td) / name
@@ -167,11 +243,36 @@ def self_tamper(root: Path) -> tuple[bool, str]:
         d = fresh("added_file")
         (d / "cain/ksr81r/extra.py").write_text("x = 1\n")
         cases.append(("unlisted_added_file", bool(unlisted_files(d))))
+        # g) the status file edited (it decides nothing, but must still be caught)
+        d = fresh("status_edit")
+        sp = d / "STATUS.json"
+        sp.write_text(sp.read_text().replace("NOT ESTABLISHED", "ESTABLISHED", 1))
+        cases.append(("status_file_edit", not manifest_check(d)[0]))
+        # h) a file AND its manifest line edited together: only the anchor can catch this
+        d = fresh("coordinated_edit")
+        orig = manifest_sha(d)
+        sp = d / "STATUS.json"
+        sp.write_text(sp.read_text().replace("NOT ESTABLISHED", "ESTABLISHED", 1))
+        mp = d / "spec/PACKAGE_MANIFEST.sha256"
+        mp.write_text("".join(
+            (f"{sha256(sp)}  STATUS.json\n" if l.split(None, 1)[1].strip() == "STATUS.json" else l + "\n")
+            for l in mp.read_text().splitlines() if l.strip()))
+        self_consistent = manifest_check(d)[0]  # expected True: the edit fooled the self-check
+        cases.append(("coordinated_file_and_manifest_edit",
+                      self_consistent and not anchor_check(d, "", orig)[0]))
     ok = all(c[1] for c in cases)
-    return ok, ", ".join(f"{n}={'rejected' if r else 'NOT REJECTED'}" for n, r in cases)
+    return ok, ", ".join(f"{n}={('ok' if r else 'FAILED') if n.startswith('control') else ('rejected' if r else 'NOT REJECTED')}"
+                         for n, r in cases)
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser(description="CAIN-43 quick integrity check (integrity only)")
+    ap.add_argument("--expect-commit", default=os.environ.get("CAIN43_EXPECT_COMMIT", ""),
+                    help="full or >=12-char commit SHA taken from outside this package")
+    ap.add_argument("--expect-manifest", default=os.environ.get("CAIN43_EXPECT_MANIFEST", ""),
+                    help="sha256 of spec/PACKAGE_MANIFEST.sha256 taken from outside this package")
+    args = ap.parse_args()
     t0 = time.perf_counter()
     print("QUICK INTEGRITY CHECK — CAIN-43 / KSR-81R reproduction package")
     print("This is an integrity check. It is NOT a reproduction and NOT a scientific replication.\n")
@@ -212,9 +313,13 @@ def main() -> int:
     ok, det = self_tamper(ROOT)
     step("self_tamper_rejected", ok, det, time.perf_counter() - t)
 
+    t = time.perf_counter()
+    ok, det, anchored = anchor_check(ROOT, args.expect_commit.strip(), args.expect_manifest.strip())
+    step("source_anchor", ok, det, time.perf_counter() - t)
+
     total = time.perf_counter() - t0
     passed = sum(r["pass"] for r in results)
-    all_ok = passed == len(results) == 7
+    all_ok = passed == len(results) == 8
     receipt = {
         "schema": "cain43.quick_integrity_check.v1",
         "kind": "QUICK INTEGRITY CHECK (not a reproduction, not a replication)",
@@ -222,6 +327,8 @@ def main() -> int:
         "environment": env, "steps": results, "passed": passed, "total": len(results),
         "seconds_total": round(total, 2), "target_seconds": TARGET_SECONDS,
         "within_target": total <= TARGET_SECONDS, "verdict": "PASS" if all_ok else "FAIL",
+        "anchored": anchored, "expect_commit": args.expect_commit or None,
+        "expect_manifest": args.expect_manifest or None, "manifest_sha256": manifest_sha(ROOT),
         "status": STATUS,
     }
     out = ROOT / "logs" / "QUICK_VERIFY.json"  # logs/ is git-ignored
@@ -234,8 +341,11 @@ def main() -> int:
     print(f"time: {total:.1f} s (target {TARGET_SECONDS:.0f} s: {'met' if total <= TARGET_SECONDS else 'NOT met'})")
     print(f"commit: {commit}")
     print(STATUS)
+    print(f"manifest sha256: {manifest_sha(ROOT)}")
+    scope = ("anchored to the expected value(s) you supplied" if anchored else
+             "UNANCHORED: checked against the package's own manifest only; add --expect-commit <sha>")
     print(f"QUICK INTEGRITY CHECK: {'PASS' if all_ok else 'FAIL'} ({passed}/{len(results)} steps)"
-          " — integrity only; run ./VERIFY_FULL.sh to execute the engine")
+          f" — {scope}; integrity only; run ./VERIFY_FULL.sh to execute the engine")
     return 0 if all_ok else 1
 
 

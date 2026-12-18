@@ -25,9 +25,17 @@ git rev-parse HEAD            # write this down; it goes in your report
 ./VERIFY_QUICK.sh
 ```
 
-Expected last line: `QUICK INTEGRITY CHECK: PASS (7/7 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine`. Exit code 0. A receipt is written to `logs/QUICK_VERIFY.json`.
+Expected last line: `QUICK INTEGRITY CHECK: PASS (8/8 steps) — UNANCHORED: ...` without options, or `— anchored to the expected value(s) you supplied` with them. Exit code 0. A receipt is written to `logs/QUICK_VERIFY.json`.
 
-Seven steps: Python version · the files listed in `spec/PACKAGE_MANIFEST.sha256` · no files the manifest does not list · `evaluator/verify_frozen.py` 10/10 · `reference/verify_ksr81r_offline.py data/sealed` 15/15 (recomputes 14 primary + 12 secondary contrasts from raw rows) · `evaluator/adversarial_tests.py` 11/11 · self-tamper test (a byte flip in a raw seed, a deleted seed, an edited engine file, an edited statistic, an edited document and an added file must all be rejected).
+**Anchor the check to something outside the package.** The manifest only checks the package against itself, so an attacker who edits a file *and* its manifest line passes the hash steps. Take the commit you are auditing from outside this repository (a paper, a citation, the organisation profile, a signed attestation) and run:
+
+```sh
+./VERIFY_QUICK.sh --expect-commit <full commit sha>   # also: --expect-manifest <sha256 of spec/PACKAGE_MANIFEST.sha256>
+```
+
+The check then fails if HEAD differs, if the working tree differs from HEAD, or if the manifest hash differs. `python3 -I tools/tamper_matrix.py` (about 2 minutes) clones the package ten times, damages each clone in one way (edited source, result, status file, manifest; status file or verifier edited *together with* its manifest line; deleted evidence; added file; committed edit of run metadata; wrong commit) and requires every one to be rejected by the step meant to catch it, after a clean control clone passes.
+
+Eight steps: Python version · the files listed in `spec/PACKAGE_MANIFEST.sha256` · no files the manifest does not list · `evaluator/verify_frozen.py` 10/10 · `reference/verify_ksr81r_offline.py data/sealed` 15/15 (recomputes 14 primary + 12 secondary contrasts from raw rows) · `evaluator/adversarial_tests.py` 11/11 · self-tamper test (a byte flip in a raw seed, a deleted seed, an edited engine file, an edited statistic, an edited document, an added file, an edited status file, and a status file edited together with its manifest line must all be rejected) · source anchor (working tree equals the commit; commit and manifest hash equal the values you passed).
 
 ## 3. Full reproduction
 

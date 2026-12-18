@@ -11,8 +11,11 @@ PY="${PYTHON:-python3}"
 WORKERS="${WORKERS:-$( "$PY" -c 'import os;print(max(1,min(8,os.cpu_count() or 1)))' )}"
 mkdir -p results logs
 START=$(date +%s)
+# Always write results/RUN_PROVENANCE.json (commit, hashes, environment, outputs, exit status).
+trap 'RC=$?; "$PY" -I tools/write_provenance.py --start "$START" --exit-status "$RC" --workers "$WORKERS" || true; exit $RC' EXIT
 echo "== 1/5 quick integrity check"
-rm -f results/EVALUATION.json
+rm -f results/EVALUATION.json results/RUN_PROVENANCE.json
+# Pass --expect-commit/--expect-manifest through: CAIN43_EXPECT_COMMIT=<sha> ./VERIFY_FULL.sh
 if ! "$PY" -I tools/verify_quick.py > logs/verify_quick.log 2>&1; then cat logs/verify_quick.log; echo "FAIL: quick integrity check failed; not running the engine"; exit 1; fi
 cat logs/verify_quick.log
 echo "== 2/5 environment"
