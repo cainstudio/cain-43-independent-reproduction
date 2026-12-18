@@ -261,7 +261,8 @@ def self_tamper(root: Path) -> tuple[bool, str]:
         cases.append(("coordinated_file_and_manifest_edit",
                       self_consistent and not anchor_check(d, "", orig)[0]))
     ok = all(c[1] for c in cases)
-    return ok, ", ".join(f"{n}={'rejected' if r else 'NOT REJECTED'}" for n, r in cases)
+    return ok, ", ".join(f"{n}={('ok' if r else 'FAILED') if n.startswith('control') else ('rejected' if r else 'NOT REJECTED')}"
+                         for n, r in cases)
 
 
 def main() -> int:
