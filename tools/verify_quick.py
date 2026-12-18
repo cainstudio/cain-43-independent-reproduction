@@ -186,12 +186,25 @@ def anchor_check(root: Path, expect_commit: str, expect_manifest: str) -> tuple[
 
 def self_tamper(root: Path) -> tuple[bool, str]:
     """Copy the package, damage it eight ways, and require rejection every time."""
-    ignore = shutil.ignore_patterns(".git", "results", "logs", "__pycache__")
+    def ignore(src: str, names: list[str]) -> set[str]:
+        rel = Path(src).resolve().relative_to(root.resolve()).as_posix()
+        drop = {n for n in names if n in (".git", "logs", "__pycache__", ".pytest_cache")}
+        for n in names:
+            r = f"{rel}/{n}" if rel != "." else n
+            if (r + "/").startswith(SKIP_RESULT_PREFIXES) or r in SKIP_RESULT_FILES:
+                drop.add(n)
+        return drop
+
     cases = []
     with tempfile.TemporaryDirectory(prefix="cain43-tamper-") as td:
         base = Path(td) / "pkg"
         shutil.copytree(root, base, ignore=ignore)
         (base / "results").mkdir(exist_ok=True)
+        # control: the undamaged copy must pass, or every "rejected" below is vacuous
+        if not manifest_check(base)[0] or unlisted_files(base):
+            return False, (f"CONTROL FAILED: undamaged copy does not pass the manifest "
+                           f"({manifest_check(base)[1]}; unlisted={unlisted_files(base)[:5]})")
+        cases.append(("control_undamaged_copy_passes", True))
 
         def fresh(name: str) -> Path:
             d = Path(td) / name
