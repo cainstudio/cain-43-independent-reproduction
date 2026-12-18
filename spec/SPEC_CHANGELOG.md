@@ -32,3 +32,13 @@ in `results/INTERNAL_CLEAN_ROOM_TEST.md` and linked raw artifacts.
 A reviewer should treat the internal run as packaging evidence only, and should read
 the deviations themselves. External researchers are asked to report their own
 deviations, including this arm.
+
+## 2026-12-18 (afternoon): anchored quick check, run provenance, tamper matrix
+
+No change to the frozen engine, the sealed record, the evaluator or any result.
+
+- Defect found by re-testing on fresh clones of `c3337e1`: editing `STATUS.json` **and** its line in `spec/PACKAGE_MANIFEST.sha256` passed the quick check (7/7), and so did a clone on a different commit. The manifest only checked the package against itself.
+- `tools/verify_quick.py` step 8 `source_anchor`: fails if the git working tree differs from HEAD; with `--expect-commit` / `--expect-manifest` (values taken from outside the package) fails unless HEAD and the manifest hash match. Without them the result is printed as UNANCHORED. The unlisted-file check now also covers committed evidence under `results/` (only gitignored run outputs are skipped). Self-tamper adds a status-file edit and a coordinated status+manifest edit.
+- `tools/tamper_matrix.py`: 10 damaged git clones plus a clean control; each damaged clone must be rejected by the step meant to catch it.
+- `tools/write_provenance.py`, called by `VERIFY_FULL.sh` on exit (pass or fail): `results/RUN_PROVENANCE.json` with repository URL, commit, source and verifier hashes, OS, Python, hardware, seeds/config, timestamps, runtime, output SHA-256 manifest, verdict and exit status. Earlier run manifests have `git_commit: null` because the engine ran without `.git`; they are left unchanged.
+- Previous manifest kept unchanged as `spec/PACKAGE_MANIFEST_2026-12-18_c3337e1.sha256`.

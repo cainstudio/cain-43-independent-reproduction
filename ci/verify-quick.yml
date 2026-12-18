@@ -30,7 +30,9 @@ jobs:
       - name: Quick integrity check (commit ${{ github.sha }})
         env:
           PYTHON: python
-        run: ./VERIFY_QUICK.sh
+        run: ./VERIFY_QUICK.sh --expect-commit ${{ github.sha }}
+      - name: Tamper matrix (every damaged clone must be rejected; offline)
+        run: python -I tools/tamper_matrix.py
       - name: Claims matrix is current and valid
         run: python -I tools/build_claims_matrix.py --check
       - name: Upload receipt
@@ -38,4 +40,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: quick-verify-${{ matrix.os }}-py${{ matrix.python }}
-          path: logs/QUICK_VERIFY.json
+          path: |
+            logs/QUICK_VERIFY.json
+            logs/TAMPER_MATRIX.json

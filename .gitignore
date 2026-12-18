@@ -10,3 +10,4 @@ results/ATTESTATION.json
 results/*.log
 logs/
 results/.adversarial-*/
+results/RUN_PROVENANCE.json
