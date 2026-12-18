@@ -1,0 +1,401 @@
+{
+  "schema": "cain43.claims_registry.v1",
+  "as_of_utc": "2026-12-18",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED",
+  "preamble": "This registry covers the claims this repository can test: the frozen KSR-81R experiment, plus the headline RSI/AGI claims so their status is stated in one place. The KSR-118..138 folders in this repository are internal studies and are not classified here; see the RSI evidence atlas for the full CAIN census. Frozen evidence commit: `55dc3eafecb7311a5bd73045e7653545b8e8cfb4` (2026-12-08). Correction of 15 Dec 2026: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r",
+  "claims": [
+    {
+      "id": "KSR81R-P1",
+      "wording": "FULL_RECURSIVE_META exceeds FROZEN_META on held-out all-task solve rate.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P1 PASS: sealed mean difference +0.1958, Holm p <= 0.05, effect >= 0.15",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P2",
+      "wording": "FULL_RECURSIVE_META exceeds FROZEN_META on the empty-library inventor-only test.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P2 PASS: sealed mean difference +0.4750, Holm p <= 0.05, effect >= 0.35",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P3",
+      "wording": "FULL_RECURSIVE_META exceeds FROZEN_META on the unseen dynamic transfer domain.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P3 PASS: sealed mean difference +0.2950, Holm p <= 0.05, effect >= 0.2",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P4",
+      "wording": "FULL_RECURSIVE_META exceeds FIRST_ORDER_ONLY on all-task solve rate.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P4 PASS: sealed mean difference +0.2192, Holm p <= 0.05, effect >= 0.15",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P5",
+      "wording": "FULL_RECURSIVE_META exceeds RESET_META on all-task solve rate.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P5 PASS: sealed mean difference +0.2258, Holm p <= 0.05, effect >= 0.15",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P6",
+      "wording": "FULL_RECURSIVE_META exceeds RANDOM_META_CHANGE on all-task solve rate.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P6 PASS: sealed mean difference +0.1242, Holm p <= 0.05, effect >= 0.08",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P7",
+      "wording": "FULL_RECURSIVE_META exceeds a 2x-budget non-recursive control at lower total eval_ops.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P7 PASS: sealed mean difference +0.3383, Holm p <= 0.05, effect >= 0.25",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "NOT ESTABLISHED",
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+    },
+    {
+      "id": "KSR81R-P8",
+      "wording": "FULL_RECURSIVE_META exceeds a 3x-budget non-recursive control at lower total eval_ops.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P8 PASS: sealed mean difference +0.2517, Holm p <= 0.05, effect >= 0.18",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "NOT ESTABLISHED",
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+    },
+    {
+      "id": "KSR81R-P9",
+      "wording": "Failure-directed diagnosis improves all-task solve rate over no diagnosis.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P9 PASS: sealed mean difference +0.0750, Holm p <= 0.05, effect >= 0.05",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P10",
+      "wording": "Failure-directed diagnosis improves all-task solve rate over random diagnosis.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P10 PASS: sealed mean difference +0.0725, Holm p <= 0.05, effect >= 0.05",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P11",
+      "wording": "FULL_RECURSIVE_META transfers better than object-knowledge-only.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P11 PASS: sealed mean difference +0.2850, Holm p <= 0.05, effect >= 0.2",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P12",
+      "wording": "Strategy-knowledge-only transfers better than FROZEN_META.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P12 PASS: sealed mean difference +0.2875, Holm p <= 0.05, effect >= 0.2",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-P13",
+      "wording": "FULL_RECURSIVE_META compounds faster than the 2x compute-matched control.",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P13 PASS: sealed mean difference +0.3806, Holm p <= 0.05, effect >= 0.3",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "NOT ESTABLISHED",
+      "limitations": "The number reproduces, but the claim does not hold: the 2x/3x/compute-matched controls reset their library every generation, so they are no-inheritance controls. KSR-143R (40 fresh seeds, library kept, 1.001x compute) found +0.0433 (95% CI +0.0208 to +0.0659), below the preregistered 0.05 bar: NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE. Correction: https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/df24b796fb94f6d9412a1228c287eda837c5afa8/corrections-2026-12-15/README.md#3-ksr-81r"
+    },
+    {
+      "id": "KSR81R-P14",
+      "wording": "FULL_RECURSIVE_META uses fewer eval_ops per admitted invention than FROZEN_META (a=worse, b=better).",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (sealed recomputation); ./VERIFY_FULL.sh (engine re-run)",
+      "expected_result": "P14 PASS: sealed mean difference +335.9162, Holm p <= 0.05, effect >= 250.0",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md",
+      "classification": "INTERNALLY REPRODUCED",
+      "limitations": "Bounded micro-IR substrate and constructed domains; a rerun of the same frozen engine, not new evidence. Second-order and equal-compute readings are covered by P7/P8/P13 and the 15 Dec correction."
+    },
+    {
+      "id": "KSR81R-V0",
+      "wording": "The frozen 1-step local V0 baseline solves 0.000 of held-out tasks.",
+      "classification": "INTERNALLY REPRODUCED",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh; ./VERIFY_FULL.sh",
+      "expected_result": "V0 PASS",
+      "limitations": "Holds in the frozen substrate only.",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md"
+    },
+    {
+      "id": "KSR81R-INV",
+      "wording": "FULL_RECURSIVE_META admits genuine inventions with zero false positives on unseen larger-size tests.",
+      "classification": "INTERNALLY REPRODUCED",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "data/sealed/KSR81R_STATISTICS.json",
+        "data/sealed/KSR81R_RAW_RESULTS",
+        "spec/EXPERIMENT_SPEC.json",
+        "cain/ksr81r"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh; ./VERIFY_FULL.sh",
+      "expected_result": "INV PASS",
+      "limitations": "Holds in the frozen substrate only.",
+      "independent_replication_status": "No independent scientific replication. The frozen engine was re-run under one signed external attestation (Darla Brown, 2026-12-15, 14/14; non-affiliation self-declared, not verified by this ledger).",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md"
+    },
+    {
+      "id": "KSR81R-S-HUMAN",
+      "wording": "FULL_RECURSIVE_META outperforms the hand-designed static meta-procedure (HUMAN_DESIGNED_META).",
+      "classification": "REFUTED",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "docs/KNOWN_LIMITATIONS.md",
+        "data/sealed/KSR81R_STATISTICS.json"
+      ],
+      "verify_command": "./VERIFY_QUICK.sh (recompute_sealed_statistics, secondary contrasts)",
+      "expected_result": "Sealed secondary contrast -0.0408 all-task solve rate, 95% CI [-0.0649, -0.0168]: the human design is better",
+      "limitations": "Secondary contrast; CAIN never claimed superiority, listed so the negative result is visible.",
+      "independent_replication_status": "Not replicated independently.",
+      "last_verified_utc": "2026-12-18 (quick check, sealed record); full engine re-run: see VERIFICATION_STATUS.md"
+    },
+    {
+      "id": "RSI-SECOND-ORDER",
+      "wording": "Recursive improvement of the improver produces a gain beyond first-order improvement at equal compute (second-order RSI).",
+      "classification": "NOT ESTABLISHED",
+      "evidence_repository": "cainstudio/cain42-rsi-evidence-atlas",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "STATUS.json",
+        "README.md"
+      ],
+      "verify_command": "Read the correction and KSR-143R; no single command establishes this",
+      "expected_result": "Status stays NOT ESTABLISHED until a preregistered equal-compute test passes its bar and is replicated",
+      "limitations": "KSR-81R's second-order contrasts (P7/P8/P13) are invalidated by the library-reset defect; KSR-143R found no gain above the bar.",
+      "independent_replication_status": "None.",
+      "last_verified_utc": "2026-12-18"
+    },
+    {
+      "id": "RSI-COMPOUNDING",
+      "wording": "Self-improvement compounds over many generations (multi-generational compounding).",
+      "classification": "NOT ESTABLISHED",
+      "evidence_repository": "cainstudio/cain42-rsi-evidence-atlas",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "STATUS.json"
+      ],
+      "verify_command": "See the evidence atlas; not testable from this package",
+      "expected_result": "Status stays NOT ESTABLISHED",
+      "limitations": "P13 is invalidated; other CAIN studies level off after a few rounds.",
+      "independent_replication_status": "None.",
+      "last_verified_utc": "2026-12-18"
+    },
+    {
+      "id": "AGI",
+      "wording": "CAIN-42/CAIN-43 is artificial general intelligence.",
+      "classification": "NOT ESTABLISHED",
+      "evidence_repository": "cainstudio/cain42-rsi-evidence-atlas",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "STATUS.json",
+        "spec/EXPERIMENT_SPEC.json"
+      ],
+      "verify_command": "None: this package does not test AGI",
+      "expected_result": "AGI: NOT ESTABLISHED",
+      "limitations": "KSR-81R is a bounded program-synthesis experiment in constructed domains.",
+      "independent_replication_status": "None.",
+      "last_verified_utc": "2026-12-18"
+    },
+    {
+      "id": "RSI-INDEPENDENT-REPLICATION",
+      "wording": "An unaffiliated researcher has independently re-implemented the experiment and produced new evidence for the recursion hypothesis (Class E).",
+      "classification": "NOT YET TESTED",
+      "evidence_repository": "cainstudio/cain-43-independent-reproduction",
+      "frozen_commit": "55dc3eafecb7311a5bd73045e7653545b8e8cfb4",
+      "artifacts": [
+        "STATUS.json",
+        "INDEPENDENT_REPLICATION_PROTOCOL.md"
+      ],
+      "verify_command": "Follow INDEPENDENT_REPLICATION_PROTOCOL.md",
+      "expected_result": "An independent report filed with INDEPENDENT_REVIEW_TEMPLATE.md",
+      "limitations": "Engine re-runs, offline checks and internal runs do not count.",
+      "independent_replication_status": "Not obtained; open to anyone.",
+      "last_verified_utc": "2026-12-18"
+    }
+  ],
+  "outside_checks": [
+    {
+      "who": "Darla Brown",
+      "what": "Signed Ed25519 attestation of a live re-run of the frozen KSR-81R engine on Android/Termux aarch64, 2026-12-15: REPRODUCED, 14/14 primary, 2/2 structural; signature verifies 11/11 (external_reproductions/2026-12-15-darla-brown/). Zenodo 10.5281/zenodo.25246277.",
+      "scope": "KSR-81R engine only. Raw seed bundle and logs not yet on Zenodo. Not a scientific replication.",
+      "independence": "Self-declared in the signed attestation; not independently verified."
+    },
+    {
+      "who": "Amanda (1amanda-ctrl)",
+      "what": "Signed paid offline review (cain-42-external-review-ledger), 7-8 Dec 2026.",
+      "scope": "Offline checks of published files; no engine re-run; not KSR-81R.",
+      "independence": "Paid; independence not verified by the ledger."
+    },
+    {
+      "who": "Unidentified (reported via FIRME AI CORPORATION)",
+      "what": "Unsigned Termux log of a KSR-81R re-run, 2026-12-11 (reported_runs/2026-12-11/).",
+      "scope": "Not counted.",
+      "independence": "Unknown."
+    },
+    {
+      "who": "CAIN operator",
+      "what": "Internal clean-room packaging runs (results/INTERNAL_CLEAN_ROOM_TEST.md, 2026-12-08) and the 2026-12-18 quick/full checks in VERIFICATION_STATUS.md.",
+      "scope": "Packaging and integrity.",
+      "independence": "Not independent."
+    }
+  ]
+}

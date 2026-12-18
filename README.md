@@ -1,10 +1,40 @@
-<!-- EXTERNAL-VERIFY-60S:BEGIN -->
-## 60-Second Zero-Dependency External Audit (`EXTBENCH-RSI-1` · `OMEGA-000002138`)
+<!-- START-HERE:BEGIN -->
+# START HERE — Independent verification of CAIN
 
-Run on any clean machine with Python 3.10+ (no pip installs, zero CAIN imports):
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED**
+
+This repository lets anyone rerun one CAIN-42 recursive-self-improvement experiment, **KSR-81R**, from the frozen engine source, offline, with Python 3.10+ and nothing else. Its result after correction: the recursive engine beats frozen, reset and random controls, but shows **no gain from recursion at equal compute** (+0.0433, below its own 0.05 bar), and a hand-designed procedure beats it.
+
+**INSPECT THE SOURCE → BUILD → RUN → REPRODUCE THE EVIDENCE → CHALLENGE THE RESULTS**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/cainstudio/cain-43-independent-reproduction/main/verify_cain42_external.py | python3 -I -
+git clone https://github.com/cainstudio/cain-43-independent-reproduction.git
+cd cain-43-independent-reproduction
+./VERIFY_QUICK.sh            # integrity check, measured 10.3 s; last line: QUICK INTEGRITY CHECK: PASS (6/6 steps)
+WORKERS=4 ./VERIFY_FULL.sh   # full engine reproduction; last line: FULL REPRODUCTION VERDICT: REPRODUCED
+```
+
+The quick check is **integrity only**. The full run is an **engine reproduction**, not a scientific replication. Neither is evidence of AGI.
+
+| | |
+|---|---|
+| Guide for researchers | [RESEARCHER_START_HERE.md](RESEARCHER_START_HERE.md) |
+| Every claim, its class, how to check it | [CLAIMS_AND_EVIDENCE_MATRIX.md](CLAIMS_AND_EVIDENCE_MATRIX.md) |
+| Latest real check results (commit, time, output) | [VERIFICATION_STATUS.md](VERIFICATION_STATUS.md) |
+| Limits · trust boundaries | [EXPERIMENTAL_LIMITATIONS.md](EXPERIMENTAL_LIMITATIONS.md) · [SECURITY_AND_TRUST_BOUNDARIES.md](SECURITY_AND_TRUST_BOUNDARIES.md) |
+| Challenge it with your own targets | [INDEPENDENT_REPLICATION_PROTOCOL.md](INDEPENDENT_REPLICATION_PROTOCOL.md) · [REPRODUCE_AND_REPORT.md](REPRODUCE_AND_REPORT.md) · [report template](INDEPENDENT_REVIEW_TEMPLATE.md) |
+| Outside checks so far | Darla Brown: signed re-run of this frozen engine, 14/14 (non-affiliation self-declared) · Amanda: signed paid offline review of other CAIN files · no independent scientific replication yet |
+<!-- START-HERE:END -->
+
+<!-- EXTERNAL-VERIFY-60S:BEGIN -->
+## Separate check of a different study: EXTBENCH-RSI-1 (`OMEGA-000002138`)
+
+**This does not check this package or KSR-81R.** `verify_cain42_external.py` downloads the EXTBENCH-RSI-1 bundle from clawx.click and GitHub, so it needs network access and a CAIN-operated website. For this package use `./VERIFY_QUICK.sh` above. If you want to run it, download the file, read it, then run it (Python 3.10+, no pip installs):
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/cainstudio/cain-43-independent-reproduction/main/verify_cain42_external.py
+less verify_cain42_external.py   # read it first
+python3 -I verify_cain42_external.py
 ```
 
 Then submit your verification receipt (or critique/failure report) using the [External Reproduction Audit Issue Template](https://github.com/cainstudio/cain-43-independent-reproduction/issues/new?template=external-reproduction-audit.md).  

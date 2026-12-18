@@ -1,0 +1,41 @@
+# PROPOSED GitHub Actions workflow — NOT ACTIVE.
+# To activate, copy to .github/workflows/verify-quick.yml (needs a token with the `workflow` scope:
+#   gh auth refresh -s workflow).
+# It runs the quick integrity check and the claim-matrix check on every push and pull request,
+# on Linux and macOS, offline after checkout. A failure fails the run; nothing is skipped.
+name: quick-integrity-check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quick:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.10", "3.12"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Quick integrity check (commit ${{ github.sha }})
+        env:
+          PYTHON: python
+        run: ./VERIFY_QUICK.sh
+      - name: Claims matrix is current and valid
+        run: python -I tools/build_claims_matrix.py --check
+      - name: Upload receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quick-verify-${{ matrix.os }}-py${{ matrix.python }}
+          path: logs/QUICK_VERIFY.json
