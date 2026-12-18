@@ -33,6 +33,8 @@ Negative tests on damaged copies (same machine): one appended byte in `data/seal
 
 Commits after `1d16874` on this branch change only wording and this status page; the engine, evaluator, scripts and sealed record are unchanged.
 
+Raw outputs of both 18 Dec runs (40 seed files of the first, evaluator output and logs of the second): [results/internal_cleanroom_2026-12-18/](results/internal_cleanroom_2026-12-18/README.md).
+
 ## External records (not run by CAIN)
 
 | Date | Who | Result | Notes |
