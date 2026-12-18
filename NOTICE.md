@@ -2,10 +2,23 @@
 
 **Owner of the canonical CAIN-42/CAIN-43 engine:** FIRME AI CORPORATION.
 
-This repository contains a **frozen snapshot** of the KSR-81R engine, released
-solely for non-commercial scientific reproduction under `LICENSE-CODE`. The
-canonical engine, its operator library and its private evaluator remain private
-and are not licensed by this repository.
+This repository contains a **frozen snapshot** of the KSR-81R engine. Since
+18 December 2026 the snapshot and everything else in this repository are licensed
+under the **Apache License 2.0** (`LICENSE`). The same engine files were already public
+under Apache-2.0 in `cainstudio/cain42-external-replication-kit-2026-12-14`.
+CAIN's current development engine, its operator library and its private evaluator
+are not in this repository and are not licensed by it.
+
+## Licence history
+
+- 8 Dec 2026: engine snapshot published under the non-commercial "CAIN-43 Research
+  Reproduction License v1.0" (`LICENSE-CODE`); documents described as CC BY 4.0;
+  the repository `LICENSE` file was Apache-2.0. These conflicted.
+- 18 Dec 2026: the owner chose Apache-2.0 for everything. `LICENSE-CODE` now only
+  points to `LICENSE`; its old text is in the git history (commit `c65c37a`).
+- The frozen preregistered specification (`spec/EXPERIMENT_SPEC.json`, field
+  `frozen_source.license`) and the sealed record keep their original wording,
+  because they are hash-pinned historical documents. That wording is superseded.
 
 ## Why the source is here
 
@@ -15,8 +28,9 @@ direct cause of the standing blocker "withheld-source live engine re-executions:
 reproduced, only re-read. For this experiment only, the operator has authorized a
 scoped **research-reproduction exception**: the exact frozen engine snapshot is
 published with pinned hashes so an unaffiliated researcher can execute the real
-engine, not a description of it. The exception does not extend to any other
-experiment, to the current development engine, or to commercial use.
+engine, not a description of it. (Since 18 Dec 2026 that snapshot is Apache-2.0,
+which permits commercial use; the exception still does not extend to the current
+development engine.)
 
 ## Frozen provenance
 

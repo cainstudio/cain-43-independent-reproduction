@@ -147,9 +147,9 @@ genuinely executable by an outsider:
 | Known nondeterminism | one disclosed hash-dependent secondary null control |
 
 The original **engine source was previously withheld** under CAIN's IP policy. It is
-released here as a frozen, non-commercial **research reproduction** snapshot under
-`LICENSE-CODE`; the canonical engine remains private. This exception exists solely so
-that the scientific claim can be executed by an outsider. See [`NOTICE.md`](NOTICE.md).
+released here as a frozen snapshot, and since 18 December 2026 it is under
+**Apache-2.0** like the rest of this repository. CAIN's current development engine and
+operator library remain private and are not part of this repository. See [`NOTICE.md`](NOTICE.md).
 
 ---
 
@@ -189,10 +189,12 @@ reproduction will be published with the same care as a successful one.
 
 ## License
 
-- Code: [`LICENSE-CODE`](LICENSE-CODE) — Research Reproduction License v1.0. Non-commercial;
-  reproduction and verification only; no redistribution of modified engine source.
-- Evidence and documents: [`LICENSE`](LICENSE) (CC BY 4.0) unless stated otherwise.
-- Commercial licensing / source access: `security@cainstudio.online`.
+Everything in this repository — the frozen engine under `cain/`, the evaluator, verifiers,
+scripts, sealed record and documents — is licensed under the **Apache License 2.0**
+([`LICENSE`](LICENSE)), from 18 December 2026. This replaces the earlier non-commercial
+Research Reproduction License (`LICENSE-CODE`, now a pointer) and the earlier CC BY 4.0
+statement for documents. Third-party records keep their own licences (for example
+Darla Brown's Zenodo record, CC BY 4.0).
 
 ---
 
