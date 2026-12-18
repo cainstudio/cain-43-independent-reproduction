@@ -14,7 +14,7 @@ The six shipped engine files match the source hashes recorded in the preregistra
 ## What is not public
 
 - The canonical CAIN-42 engine repository (private `cainstudio/cain-42-ksr81r-autonomous-invention`; its KSR-81R files are the ones shipped here), the current development engine, its operator library and private evaluator.
-- **The run code for KSR-143R**, the correction run that decides the equal-compute (second-order) question, was not found in any public repository on 18 Dec 2026. Its numbers can be read but not yet re-run by an outsider.
+- ~~KSR-143R run code~~ — **published 18 Dec 2026** in the [evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528/research/KSR-143R) (code, seeds, rows regenerated with the original runner; the original 8 Dec rows were not kept). Experiment A of that report (KSR-20) used a private engine and remains report-only.
 - Product code (MCPGate, trust fabric) and production infrastructure.
 - Signing keys for CAIN's own seals. Only public keys are published.
 
