@@ -4,10 +4,10 @@
 
 | Part | Path | Licence |
 |---|---|---|
-| Frozen KSR-81R engine snapshot (6 Python files) | `cain/ksr81r/` | `LICENSE-CODE`: CAIN-43 Research Reproduction License — non-commercial, reproduction and verification only. **Source-available, not OSI open source.** |
-| Evaluator, verifiers, runner, tools, docs, sealed record | everything else | The repository's `LICENSE` file is Apache-2.0 (this is what GitHub displays). Older text in `README.md` says documents are CC BY 4.0. **This conflict is unresolved and needs the owner's decision**; until then treat code outside `cain/` as Apache-2.0 and documents as available under at least CC BY 4.0. |
+| Frozen KSR-81R engine snapshot (6 Python files) | `cain/ksr81r/` | **Apache-2.0** (since 18 Dec 2026; before that a non-commercial research licence) |
+| Evaluator, verifiers, runner, tools, docs, sealed record | everything else | **Apache-2.0** (`LICENSE`) |
 
-**Second licence conflict (found 18 Dec 2026, internal engine audit):** the same six engine files and the original runner are also public under Apache-2.0 in [`cain42-external-replication-kit-2026-12-14`](https://github.com/cainstudio/cain42-external-replication-kit-2026-12-14) (commit `37fc406`). So `NOTICE.md`'s statement that the engine is released here only under the research licence is out of date. Which licence governs is the owner's decision; neither licence file has been changed.
+**Licence decision (18 Dec 2026):** the owner chose Apache-2.0 for everything in this repository. This resolves two earlier conflicts: the non-commercial `LICENSE-CODE` versus the Apache-2.0 `LICENSE` and the CC BY 4.0 statement in the README, and this repository versus `cain42-external-replication-kit-2026-12-14`, which already published the same engine files under Apache-2.0. History: [NOTICE.md](NOTICE.md).
 
 The six shipped engine files match the source hashes recorded in the preregistration and the private canonical source (checked file by file in the internal audit). `engine/run_frozen.py` replaces the original `run_confirm.py`; it makes the same per-seed call and adds `PYTHONHASHSEED=0`.
 

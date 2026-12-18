@@ -12,7 +12,7 @@ authors:
   - name: "CAIN / FIRME AI Corporation"
 version: "1.0.0"
 date-released: "2026-12-08"
-license: "LicenseRef-CAIN-Research-Reproduction-1.0"
+license: "Apache-2.0"
 repository-code: "https://github.com/cainstudio/cain-43-independent-reproduction"
 keywords:
   - reproducibility

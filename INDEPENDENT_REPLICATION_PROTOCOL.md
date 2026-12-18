@@ -55,7 +55,7 @@ Also report whether new capabilities are genuinely new or recombinations of huma
 
 ## 6. Independent re-implementation (strongest)
 
-The strongest replication does not run CAIN's code at all: re-implement the method from the description in `spec/EXPERIMENT_SPEC.json`, `docs/` and the source, run it on your targets, and compare. Licence note: the frozen engine is under a non-commercial research licence (`LICENSE-CODE`); a clean re-implementation from the published description is your own work.
+The strongest replication does not run CAIN's code at all: re-implement the method from the description in `spec/EXPERIMENT_SPEC.json`, `docs/` and the source, run it on your targets, and compare. Licence note: the frozen engine is Apache-2.0, so you may reuse or modify it; a clean re-implementation from the published description is still the stronger test.
 
 ## 7. Report
 
