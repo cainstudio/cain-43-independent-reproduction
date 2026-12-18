@@ -1,0 +1,43 @@
+KSR-81R frozen run: 40 seed(s), 16 arms, 10 gens, budget 260, workers 2
+  seed 1000: all=0.7667 inv=1.0000 xfer=0.6000 inventions=20 ops=19444 wall=38.8s
+  seed 1001: all=0.7333 inv=0.8889 xfer=0.6000 inventions=19 ops=23295 wall=39.3s
+  seed 1002: all=0.6667 inv=0.7778 xfer=0.7000 inventions=15 ops=29004 wall=39.4s
+  seed 1003: all=0.5000 inv=0.4444 xfer=0.3000 inventions=12 ops=30069 wall=41.7s
+  seed 1004: all=0.6333 inv=0.8333 xfer=0.6000 inventions=11 ops=34850 wall=35.5s
+  seed 1005: all=0.6667 inv=0.7222 xfer=0.7000 inventions=13 ops=29440 wall=35.6s
+  seed 1006: all=0.7667 inv=1.0000 xfer=0.6000 inventions=20 ops=22351 wall=35.0s
+  seed 1007: all=0.8000 inv=0.8333 xfer=0.6000 inventions=18 ops=30528 wall=36.7s
+  seed 1008: all=0.6333 inv=0.8333 xfer=0.5000 inventions=15 ops=28394 wall=30.1s
+  seed 1009: all=0.7667 inv=1.0000 xfer=0.7000 inventions=18 ops=26598 wall=30.7s
+  seed 1010: all=0.7333 inv=0.8889 xfer=0.5000 inventions=19 ops=28106 wall=29.6s
+  seed 1011: all=0.8000 inv=1.0000 xfer=0.7000 inventions=21 ops=23531 wall=29.5s
+  seed 1012: all=0.6333 inv=0.7778 xfer=0.7000 inventions=14 ops=30314 wall=31.8s
+  seed 1013: all=0.6667 inv=0.6667 xfer=0.6000 inventions=17 ops=28419 wall=34.4s
+  seed 1014: all=0.7000 inv=1.0000 xfer=0.6000 inventions=16 ops=28260 wall=33.0s
+  seed 1015: all=0.8000 inv=0.9444 xfer=0.6000 inventions=20 ops=24477 wall=32.4s
+  seed 1016: all=0.7000 inv=0.7778 xfer=0.5000 inventions=20 ops=23020 wall=33.9s
+  seed 1017: all=0.7667 inv=0.9444 xfer=0.7000 inventions=17 ops=27169 wall=34.9s
+  seed 1018: all=0.5333 inv=0.8333 xfer=0.5000 inventions=12 ops=28327 wall=38.6s
+  seed 1019: all=0.6667 inv=1.0000 xfer=0.6000 inventions=17 ops=26588 wall=38.9s
+  seed 1020: all=0.7333 inv=0.8889 xfer=0.5000 inventions=19 ops=28176 wall=38.6s
+  seed 1021: all=0.7333 inv=1.0000 xfer=0.7000 inventions=17 ops=26167 wall=38.4s
+  seed 1022: all=0.7333 inv=0.7222 xfer=0.6000 inventions=17 ops=23144 wall=33.3s
+  seed 1023: all=0.7333 inv=0.7778 xfer=0.6000 inventions=19 ops=27870 wall=33.3s
+  seed 1024: all=0.7667 inv=1.0000 xfer=0.6000 inventions=19 ops=22051 wall=32.8s
+  seed 1025: all=0.6667 inv=0.8333 xfer=0.6000 inventions=18 ops=28983 wall=32.9s
+  seed 1026: all=0.8000 inv=0.7778 xfer=0.5000 inventions=22 ops=22890 wall=34.5s
+  seed 1027: all=0.7667 inv=0.8333 xfer=0.6000 inventions=18 ops=25351 wall=35.5s
+  seed 1028: all=0.8000 inv=0.6667 xfer=0.4000 inventions=20 ops=27502 wall=34.1s
+  seed 1029: all=0.7667 inv=0.8333 xfer=0.6000 inventions=21 ops=26766 wall=36.3s
+  seed 1030: all=0.7333 inv=0.9444 xfer=0.6000 inventions=17 ops=24304 wall=38.5s
+  seed 1031: all=0.7667 inv=0.8889 xfer=0.5000 inventions=20 ops=25717 wall=36.1s
+  seed 1032: all=0.7667 inv=0.8333 xfer=0.7000 inventions=16 ops=27297 wall=36.3s
+  seed 1033: all=0.8333 inv=0.7778 xfer=0.6000 inventions=18 ops=23712 wall=33.1s
+  seed 1034: all=0.8333 inv=1.0000 xfer=0.7000 inventions=19 ops=28483 wall=32.2s
+  seed 1035: all=0.7000 inv=0.9444 xfer=0.6000 inventions=16 ops=28846 wall=35.3s
+  seed 1036: all=0.6667 inv=0.8333 xfer=0.6000 inventions=14 ops=28725 wall=36.8s
+  seed 1037: all=0.7667 inv=0.9444 xfer=0.7000 inventions=19 ops=24524 wall=37.1s
+  seed 1038: all=0.8333 inv=0.9444 xfer=0.6000 inventions=20 ops=26554 wall=36.6s
+  seed 1039: all=0.7000 inv=0.8889 xfer=0.5000 inventions=17 ops=29338 wall=34.1s
+
+wrote 40/40 seed files to /work/results/reproduction in 706.6s
