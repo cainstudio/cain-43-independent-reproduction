@@ -1,0 +1,18 @@
+[PASS] control_valid: expected=REPRODUCED got=REPRODUCED
+[PASS] tampered_value: expected=reject got=NOT_REPRODUCED
+[PASS] forged_embedded_verdict: expected=reject got=NOT_REPRODUCED
+[PASS] missing_seed: expected=INVALID got=INVALID
+[PASS] duplicate_seed: expected=INVALID got=INVALID
+[PASS] altered_seed: expected=INVALID got=INVALID
+[PASS] missing_trial: expected=INVALID got=INVALID
+[PASS] wrong_budget: expected=INVALID got=INVALID
+[PASS] missing_arm: expected=INVALID got=INVALID
+[PASS] tampered_sealed_statistics: expected=reject got=NOT_REPRODUCED
+[PASS] recomputes_statistics: expected=14 contrasts got=14
+
+SUMMARY: 11/11 adversarial checks passed
+
+real	0m7.214s
+user	0m0.034s
+sys	0m0.021s
+rc=0
