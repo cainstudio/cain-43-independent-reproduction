@@ -14,6 +14,7 @@ All rows below were run by CAIN's own operator sessions. **They are internal che
 | 2026-12-18 03:3x | `b06a80c` (7 steps), host | same host | `PASS (7/7 steps)` | 8.3–11.1 s |
 | 2026-12-18 03:40 | `b06a80c`, Docker `python:3.12.7-slim`, `--network none`, 2 CPUs, 3 runs, box busy with other jobs | x86_64, CPython 3.12.7 | `PASS (7/7 steps)` each time | 19.0–20.5 s |
 | 2026-12-18 03:44 | `1d16874`, inside the full-run container | x86_64, CPython 3.12.7 | `PASS (7/7 steps)` | 11.5 s |
+| 2026-12-18 ~04:20 | `c9dc8ee` (main after PR #6), fresh public clone | Linux x86_64, CPython 3.14.4 | **FAIL (6/7)**: `package_manifest_sha256` — run B's log files were listed but not committed (`.gitignore` ignores every `logs/` folder). The check before merging ran on a working copy where the files existed. Fixed by renaming the folder to `run_logs/`. The active GitHub workflow does not run `VERIFY_QUICK.sh`, so it stayed green; `ci/verify-quick.yml` would have caught this. | 9.3 s |
 
 Negative tests on damaged copies (same machine): one appended byte in `data/sealed/KSR81R_RAW_RESULTS/seed_1005.json` → `FAIL (2/6)`, exit 1; deleted `cain/ksr81r/meta.py` → `FAIL (3/6)`, exit 1; changed `.gitignore` → `FAIL (5/6)`, exit 1.
 
