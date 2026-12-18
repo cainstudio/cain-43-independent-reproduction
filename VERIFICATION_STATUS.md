@@ -21,7 +21,12 @@ Negative tests on damaged copies (same machine): one appended byte in `data/seal
 | 2026-12-18 03:22–03:36 | `c65c37afa1ba1fd5d9639f6cc711c63335f06b90` (main) | Docker image built from `environment/Dockerfile` (`python:3.12.7-slim-bookworm`, image `sha256:f7558eedb72b…`), `--network none`, 700 MB, 2 CPUs, 2 workers, non-root user; fresh clone, no caches or credentials | `REPRODUCED`: 14/14 primary, 2/2 structural, 0 mismatches on 15 deterministic arms over 40 seeds, 6 disclosed deviations on `SHUFFLED_FAILURE_MEMORY` (expected); evaluator tamper suite 11/11; verify_frozen 10/10 | engine **14 min 1 s**; whole run 14 min 10 s ([audit and logs](docs/engine-audit-2026-12-18/README.md)) |
 | 2026-12-08 | package at publication | Linux x86_64, 8 CPUs, 6 workers, CPython 3.14.4 | `REPRODUCED`, 14/14, 2/2, 0 mismatches ([record](results/INTERNAL_CLEAN_ROOM_TEST.md)) | 372 s |
 
-`./VERIFY_FULL.sh` itself (the wrapper added on 18 Dec): see the row added below when its first end-to-end run finishes.
+### `./VERIFY_FULL.sh` end to end (wrapper added 18 Dec)
+
+| Date (UTC) | Commit | Environment | Result | Time |
+|---|---|---|---|---|
+| 2026-12-18 03:42 | `b06a80c` | Docker from `environment/Dockerfile` (image `sha256:60ed25fc2f7e…`), `--network none`, 2 CPUs, 700 MB, `WORKERS=2`, fresh clone | **FAIL**: `mkdir: cannot create directory 'logs': Permission denied`. The Dockerfile left `/work` owned by root, so the non-root user could not write `logs/` (the same bug stopped `make full`). Fixed in `1d16874`. | 1 s |
+| 2026-12-18 (running) | `1d16874` | same, image `sha256:7271a00159f9…` | result will be added here when the run ends, pass or fail | — |
 
 ## External records (not run by CAIN)
 
